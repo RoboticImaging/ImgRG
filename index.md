@@ -10,7 +10,7 @@ The meetings are held once a week (day and time subject to change depending on a
 
 | Date | Presenter | Type | Title | Venue | Related Link |   
 | ---------| ----------- | ----------- | ---- | ---------| ----------- |
-| 01.12.2026 | All | Paper | ImgRG Top Papers Retrospective | -- | |
+| 01.12.2026 | All | Paper | ImgRG Top Papers Retrospective | -- | [Spreadsheet](https://docs.google.com/spreadsheets/d/1meXm89N0TnqWeTl1r6dlXBuwp_x-4JO-RJPosco7s2I/edit?gid=1938911987#gid=1938911987) |
 | 08.12.2026 | All | Debate | Our first ImgRG debate! | -- | [Topics](https://docs.google.com/spreadsheets/d/1uz3jG8vIOGlZFixiAKDKr5_npC3dXLh-dg1MuENLR3U/edit?usp=sharing) |
 
 
