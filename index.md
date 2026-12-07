@@ -10,8 +10,8 @@ The meetings are held once a week (day and time subject to change depending on a
 
 | Date | Presenter | Type | Title | Venue | Related Link |   
 | ---------| ----------- | ----------- | ---- | ---------| ----------- |
-| 01.12.2026 | All | Paper | ImgRG Top Papers Retrospective | -- | [Spreadsheet](https://docs.google.com/spreadsheets/d/1meXm89N0TnqWeTl1r6dlXBuwp_x-4JO-RJPosco7s2I/edit?gid=1938911987#gid=1938911987) |
-| 08.12.2026 | All | Debate | Our first ImgRG debate! | -- | [Topics](https://docs.google.com/spreadsheets/d/1uz3jG8vIOGlZFixiAKDKr5_npC3dXLh-dg1MuENLR3U/edit?usp=sharing) |
+| 09.12.2026 | Jon Arrizabalaga | Invited Talk | Rethinking Robot Autonomy: The Case for Online Optimization | -- | -- |
+| 15.12.2026 | Tim Schneider | Invited Talk | -- | -- | -- |
 
 
 ## Members 
@@ -80,6 +80,7 @@ The meetings are held once a week (day and time subject to change depending on a
 
 | Date | Presenter | Type | Title | Venue* | Related Link |  
 | ---------| ----------- | ----------- | ---- | ---------| ----------- |
+| 01.12.2026 | All | Paper | ImgRG Top Papers Retrospective | -- | [Spreadsheet](https://docs.google.com/spreadsheets/d/1meXm89N0TnqWeTl1r6dlXBuwp_x-4JO-RJPosco7s2I/edit?gid=1938911987#gid=1938911987) |
 | 24.11.2026 | Kavisha Vidanapathirana | Paper | Physics-based Decomposition of Reflectance and Shading using a Single Visible-Thermal Image Pair | CVPR 2026 | [Paper](https://vt-intrinsic.github.io/static/pdfs/VT-Intrinsic_CVPR26.pdf) [Project page](https://vt-intrinsic.github.io/) |
 | 17.11.2026 | Sheila Sutjipto | Paper | SplatCtrl: Perception–Action Coupling via Gaussian Scene Representations and Reactive Robot Control | ICRA2026 | [Paper](https://www.merl.com/publications/docs/TR2026-069.pdf) |
 | 10.11.2026 | Postpone for faculty retreat | -- | -- | -- | -- |
