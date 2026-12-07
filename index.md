@@ -10,7 +10,7 @@ The meetings are held once a week (day and time subject to change depending on a
 
 | Date | Presenter | Type | Title | Venue | Related Link |   
 | ---------| ----------- | ----------- | ---- | ---------| ----------- |
-| 09.12.2026 | Jon Arrizabalaga | Invited Talk | Rethinking Robot Autonomy: The Case for Online Optimization | -- | -- |
+| 09.12.2026 | Jon Arrizabalaga | Invited Talk | Rethinking Robot Autonomy: The Case for Online Optimization | -- | [Jon's webpage](https://jonarriza96.github.io/) |
 | 15.12.2026 | Tim Schneider | Invited Talk | -- | -- | -- |
 
 
