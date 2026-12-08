@@ -1,0 +1,15 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Keep wide tables from widening the page on mobile */
+table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+td, td a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
