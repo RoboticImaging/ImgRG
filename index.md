@@ -4,7 +4,7 @@ This page keeps track of the on-going imaging reading group activities. You will
 
 Our meetings generally alternate between reviewing a recent paper in detail, a section of a computational imaging textbook, and conference proceedings. Topics of interest span most of visual computing including computational imaging, computer vision, machine learning, and graphics covering novel cameras, representations and algorithms/architectures that let robots see and do. To get an idea of the papers we find interesting, browse our [ImgRG stack](https://docs.google.com/spreadsheets/d/1_Lj0cImZfRhMADH98qLCQTXqkdK8AkApGglodizGZUE/edit?usp=sharing).
 
-The meetings are held once a week (day and time subject to change depending on availabilities) in hybrid mode: via Zoom and hopefully and  in-person at J04/J18 conference rooms, Australian Centre For Robotics (ACFR), The University of Sydney, NSW, Australia. If you like to join Robotic Imaging Reading Group, feel free to contact us. You can subscribe to the mailing list [here](https://lists.acfr.usyd.edu.au/postorius/lists/imgrg.acfr.usyd.edu.au/).
+The meetings are held once a week (day and time subject to change depending on availabilities) in hybrid mode: via Zoom and hopefully in-person at J04/J18 conference rooms, Australian Centre For Robotics (ACFR), The University of Sydney, NSW, Australia. If you like to join Robotic Imaging Reading Group, feel free to contact us. You can subscribe to the mailing list [here](https://lists.acfr.usyd.edu.au/postorius/lists/imgrg.acfr.usyd.edu.au/).
 
 ## Upcoming Reading Sessions 
 
@@ -55,7 +55,6 @@ The meetings are held once a week (day and time subject to change depending on a
   * Dr. Ziting Wen
   * Dr. James Allworth
   * Dr. Stephany Berrio
-  * Dr. Liyang Liu
   * Dr. Mitch Bryson
   * Georgia Markham
   * Dr. Kunming Li
@@ -68,13 +67,13 @@ The meetings are held once a week (day and time subject to change depending on a
 
 ## Past Presentations
 
-[Archive](#Archive)
-[2021](#2021)
-[2022](#2022)
-[2023](#2023)
-[2024](#2024)
-[2025](#2025)
 [2026](#2026)
+[2025](#2025)
+[2024](#2024)
+[2023](#2023)
+[2022](#2022)
+[2021](#2021)
+[Archive](#archive)
 
 ### 2026
 
@@ -93,8 +92,8 @@ The meetings are held once a week (day and time subject to change depending on a
 | 22.09.2026 | Jen Wakulicz | Paper | Continuum Robot Localization using Distributed Time-of-Flight Sensors | RSS2026 | [Paper](https://arxiv.org/pdf/2602.07209) [Code](https://github.com/utiasASRL/space_time_continuum) |
 | 15.09.2026 | Connor Langford | Tutorial | Diffractive Optics Optimisation for the Astrometric Detection of Exoplanets  | - | [Code](https://louisdesdoigts.github.io/dLux/latest/mask_design/) |
 | 08.09.2026 | Jason Lai | Paper | Inverse Rendering for Modeling with Line Primitives | SIGGRAPH Asia | [Paper](https://kenji-tojo.github.io/sa26-line-primitives/resources/sa26_lines_paper.pdf) [Project page](https://kenji-tojo.github.io/sa26-line-primitives/) |
-| 25.08.2026 | Will McDonald | Paper | A Hybrid 2D–3D RGB-D Method for Growth Axis Estimation and Robotic Grasp Pose Generation of Phalaenopsis Orchid Buds | MethodsX | [Paper](https://www.sciencedirect.com/science/article/pii/S2215016126003201) |
 | 01.09.2026 | Donald Dansereau | Lecture | Computational imaging | USyd J07.S213 | |
+| 25.08.2026 | Will McDonald | Paper | A Hybrid 2D–3D RGB-D Method for Growth Axis Estimation and Robotic Grasp Pose Generation of Phalaenopsis Orchid Buds | MethodsX | [Paper](https://www.sciencedirect.com/science/article/pii/S2215016126003201) |
 | 18.08.2026 | Nikolai Goncharov | Paper | RCTrans: Transparent Object Reconstruction in Natural Scene via Refractive Correspondence Estimation | SIGGRAPH Asia 2025 | [Paper](https://arkgao.github.io/RCTrans/pdf/main.pdf) [Project page](https://arkgao.github.io/RCTrans/) |
 | 11.08.2026 | Jack Naylor | Paper | Super-Resolution with Structured Motion | ICCP 2025 | [Paper](https://www.computer.org/csdl/proceedings-article/iccp/2025/11143835/29JEcGysc7u) [Follow-up](https://arxiv.org/pdf/2604.21810) |
 | 04.08.2026 | Narmada Balasooriya | Paper | Multi S-Graphs: An Efficient Distributed Semantic-Relational Collaborative SLAM | RA-L | [Paper](https://arxiv.org/abs/2401.05152) [Code](https://github.com/snt-arg/multi_s_graphs_docker) |
@@ -106,8 +105,8 @@ The meetings are held once a week (day and time subject to change depending on a
 | 23.06.2026 | All | Paper | CVPR 2026 Papers| CVPR | [Accepted papers](https://docs.google.com/spreadsheets/d/1XgJrEih_ern98TBJxBNPeS2F0QomIRoKk3ZQiltMdHc/edit?gid=1971719182#gid=1971719182) |
 | 16.06.2026 | All | Paper | CVPR 2026 Papers | CVPR | [Accepted papers](https://docs.google.com/spreadsheets/d/1XgJrEih_ern98TBJxBNPeS2F0QomIRoKk3ZQiltMdHc/edit?gid=1971719182#gid=1971719182) |
 | 09.06.2026 | Pengshuo Li | Paper | Weakly Supervised Cross-Modal Learning for 4D Radar Scene Flow Estimation | ICML 2026 | [Paper](https://arxiv.org/abs/2605.18507) [Code](https://github.com/FuJingyun/IterFlow) |
-| 26.05.2026 | James Gray | Paper | Thermal Polarimetric Multi-view Stereo | ICCV2025 | [Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Kushida_Thermal_Polarimetric_Multi-view_Stereo_ICCV_2025_paper.html) |
 | 02.06.2026 | - | - | Postpone for ICRA | - | - |
+| 26.05.2026 | James Gray | Paper | Thermal Polarimetric Multi-view Stereo | ICCV2025 | [Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Kushida_Thermal_Polarimetric_Multi-view_Stereo_ICCV_2025_paper.html) |
 | 19.05.2026 | Jason Lai | Paper | DiffSoup: Direct Differentiable Rasterization of Triangle Soup for Extreme Radiance Field Simplification | CVPR2026 | [Project page](https://kenji-tojo.github.io/publications/diffsoup/) |
 | 12.05.2026 | Jennifer Wakulicz | Paper | ManiVID-3D: Generalizable View-Invariant Reinforcement Learning for Robotic Manipulation via Disentangled 3D Representations | RA-L | [Project](https://zheng-joe-lee.github.io/manivid3d/) |
 | 05.05.2026 | Connor Langford | Paper | High-speed vertical positioning stage with integrated dual-sensor arrangement | | |
@@ -226,11 +225,11 @@ The meetings are held once a week (day and time subject to change depending on a
 | ---------| ----------- | ---------| ----------- |
 | 05.12.2023 | All  | ImgRG Retrospective | [link](https://docs.google.com/spreadsheets/d/1meXm89N0TnqWeTl1r6dlXBuwp_x-4JO-RJPosco7s2I/edit?usp=sharing)    |
 | 07.11.2023 | Bhargava | Morphological Evolution of Physical Robots through Model-Free Phenotype Development | [link](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0128444&xid=17259,15700021,15700124,15700186,15700190,15700201,15700248)   |
-| 24.10.2023 | Alex | A Revised Underwater Image Formation Mode   | [link](https://openaccess.thecvf.com/content_cvpr_2018/papers/Akkaynak_A_Revised_Underwater_CVPR_2018_paper.pdf)    |
+| 24.10.2023 | Alex | A Revised Underwater Image Formation Model   | [link](https://openaccess.thecvf.com/content_cvpr_2018/papers/Akkaynak_A_Revised_Underwater_CVPR_2018_paper.pdf)    |
 | 10.10.2023 | All  | IROS Week   | [link](https://docs.google.com/spreadsheets/d/1nqtU_RZaBfcfqUrj7SRA4Xn1BGsSh6b0sicMCdbTicI/edit?usp=sharing)    |
 | 19.09.2023 | Video    | Gaussian Splatting Author Video |     |
 | 12.09.2023 | Danish   | Structured Light Patterns   | [link](https://openaccess.thecvf.com/content_cvpr_2018/html/Mirdehghan_Optimal_Structured_Light_CVPR_2018_paper.html)   |
-| 29.08.2023 | Ryan | Perspective Fields for Single Image Camera Calibration  | [link](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://openaccess.thecvf.com/content/CVPR2023/papers/Jin_Perspective_Fields_for_Single_Image_Camera_Calibration_CVPR_2023_paper.pdf&ved=2ahUKEwiZ547Jt9SFAxX83TgGHcZFAmIQFnoECBUQAQ&usg=AOvVaw0AfMRFjvTCAP0nez3tnwzT) |
+| 29.08.2023 | Ryan | Perspective Fields for Single Image Camera Calibration  | [link](https://openaccess.thecvf.com/content/CVPR2023/papers/Jin_Perspective_Fields_for_Single_Image_Camera_Calibration_CVPR_2023_paper.pdf) |
 | 15.08.2023 | All  | CVPR Week   | [link](https://docs.google.com/spreadsheets/d/1i9sQo_DjgSBh7cxFD2acQlS2dRITuYU12PGdm_cpXyA/edit?usp=sharing)    |
 | 08.08.2023 | Jack | 3D Gaussian Splatting for Real-Time Radiance Field Rendering    | [link](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf)  |
 | 31.07.2023 | Oliver   | The Differentiable Lens: Compound Lens Search over Glass Surfaces and Materials for Object Detection    | [link](https://openaccess.thecvf.com/content/CVPR2023/papers/Cote_The_Differentiable_Lens_Compound_Lens_Search_Over_Glass_Surfaces_and_CVPR_2023_paper.pdf)     |
@@ -299,7 +298,7 @@ The meetings are held once a week (day and time subject to change depending on a
 | 29.10.2021 | Bring your Favourite Paper Session | 3-4 minutes presentation by each member <br/> *Dr.Don* - Light Field Networks: Neural Scene Representations with Single-Evaluation Rendering <br/> *Dr. Liyang* - Skeleton-Based Action Recognition with Directed Graph Neural Networks <br/> *Heather* - Underwater Image Processing by an Adversarial Network with Feedback Control <br/> *Ryan* - Deep Semantic Segmentation at the Edge for Autonomous Navigation in Vineyard Rows <br/> *Avie* - Time-Travel Rephotography | [link](https://vsitzmann.github.io/lfns/) <br/> [link](https://arxiv.org/pdf/1801.07455.pdf) <br/> [link](https://openaccess.thecvf.com/content_CVPR_2019/papers/Shi_Skeleton-Based_Action_Recognition_With_Directed_Graph_Neural_Networks_CVPR_2019_paper.pdf) <br/> [link](https://link.springer.com/chapter/10.1007/978-3-030-60633-6_38) <br/> [link](https://arxiv.org/abs/2107.00700) <br/> [link](https://time-travel-rephotography.github.io/#) <br/> |
 | 22.10.2021 | Dr. Mehala | MaskFlownet: Asymmetric Feature Matching with Learnable Occlusion Mask | [link](https://arxiv.org/abs/2003.10955) |
 | 15.10.2021 | Avie | Defocus Map Estimation and Deblurring from a Single Dual-Pixel Image | [link](https://imaging.cs.cmu.edu/dual_pixels/assets/dual_pixel_ICCV_2021.pdf) |
-| 08.10.2021 | Heather | Deep RGB-D Saliency Detection with Depth-Sensitive Attention and AutomaticMulti-Modal Fusion | [link](https://openaccess.thecvf.com/content/CVPR2021/html/Sun_Deep_RGB-D_Saliency_Detection_With_Depth-Sensitive_Attention_and_Automatic_Multi-Modal_CVPR_2021_paper.html) |
+| 08.10.2021 | Heather | Deep RGB-D Saliency Detection with Depth-Sensitive Attention and Automatic Multi-Modal Fusion | [link](https://openaccess.thecvf.com/content/CVPR2021/html/Sun_Deep_RGB-D_Saliency_Detection_With_Depth-Sensitive_Attention_and_Automatic_Multi-Modal_CVPR_2021_paper.html) |
 | 01.10.2021 | IROS 2021 Conference Week | - | - |
 | 24.09.2021 | Ziting | Exploring Simple Siamese Representation Learning | [link](https://openaccess.thecvf.com/content/CVPR2021/papers/Chen_Exploring_Simple_Siamese_Representation_Learning_CVPR_2021_paper.pdf) |
 | 17.09.2021 | Will | Motion Adaptive Deblurring with Single-Photon Cameras | [link](https://arxiv.org/abs/2012.07931) |
@@ -340,25 +339,11 @@ The meetings are held once a week (day and time subject to change depending on a
 * [The Matrix Cookbook](https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf)
 
 ### Textbooks
-* [Computation Imaging](https://imagingtext.github.io/)
+* [Computational Imaging](https://imagingtext.github.io/)
 * [Computational Imaging through Atmospheric Turbulence](https://nchimitt.github.io/book/)
 
 ### A curated list of awesome robotic imaging resources
 * [Awesome Robotic Imaging](https://github.com/avie00/Awesome-Robotic-Imaging)
-
-### Upcoming Conferences 
-* [ICCP 2022: International Conference on Computational Photography](https://iccp-conference.org/) - Computational Imaging
-* [SIGGRAPH](http://kesen.realtimerendering.com/sig2022.html) - Graphics, Robotic Imaging
-* [Computer Vision Foundation open access](http://cvpr2022.thecvf.com/) - Robotic Imaging, Computer Vision, Robotic Vision
-* [IROS 2022: International Conference on Intelligent Robots and Systems](https://iros2022.org/) - Robotic Vision
-* [ECCV 2022: European Conference on Computer Vision](https://eccv2022.ecva.net)) - Robotic Vision; Computer Vision
-
-### Recent Conferences
-* [ICRA 2022: International Conference on Robotics and Automation](https://www.icra2022.org/) - Robotic Vision
-* [IROS: 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems](https://www.iros2021.org/) - Robotic Vision
-* [SIGGRAPH](https://kesen.realtimerendering.com/sig2021.html) - Graphics
-* [NeurIPS Proceedings](https://proceedings.neurips.cc//) - Robotic Vision, Machine Learning
-* [Computer Vision Foundation open access](https://openaccess.thecvf.com/menu) - Robotic Imaging, Robotic Vision, Computer Vision
 
 ### Contact Us
 Organizer:
@@ -398,7 +383,7 @@ Alexandre Cardaillac (alexandre dot cardaillac at sydney dot edu dot au)
 | Pablo | 10th Mar | Introduction to Stereovision and demonstration | [Link](https://www.stereolabs.com/) |
 | Lloyd | 25th Feb | Multimodal Deep Autoencoders for Control of a Mobile Robot | [PDF](http://www.araa.asn.au/acra/acra2015/papers/pap149.pdf) |
 | Rishi | 18th Feb | Fisher and VLAD with FLAIR | [PDF](http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Sande_Fisher_and_VLAD_2014_CVPR_paper.pdf) |
-| Anastasia V | 11th Feb | Visual-inertial navigation for pinpoint planetary landing using scale-based landmark matching | [Link](http://www.sciencedirect.com/science/article/pii/S0921889016000142) |
+| Anastasiia V | 11th Feb | Visual-inertial navigation for pinpoint planetary landing using scale-based landmark matching | [Link](http://www.sciencedirect.com/science/article/pii/S0921889016000142) |
 | Suchet B | 4th Feb | Lempitsky [2010] Learning to Count Objects in Images | [Link](http://www.robots.ox.ac.uk/~vgg/research/counting/) |
 | Alex Z | 28th Jan | Accurate 3d Pose Estimation from a Single Depth Image | [PDF](https://www.inf.ethz.ch/personal/pomarc/pubs/YeICCV11.pdf) |
 
@@ -449,7 +434,7 @@ Alexandre Cardaillac (alexandre dot cardaillac at sydney dot edu dot au)
 | Alex | 30 Oct | Dimensionality Reduction of Hyperspectral Images Based on Robust Spatial Information Using Locally Linear Embedding | This paper (Fang et al, 2014): [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6779602&tag=1) <br>Original LLE paper (Roweis & Saul, 2000): [Link](http://www.sciencemag.org/content/290/5500/2323.short) <br>SCLLE paper (Mohan et al, 2007): [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4156166) |
 | Suchet | 23 Oct | Scene parsing with Multiscale Feature Learning, Purity Trees, and Optimal Covers | [PDF](http://pub.clement.farabet.net/icml12.pdf) |
 | Victor | 16 Oct | Combining 3D Shape, Color, and Motion for Robust Anytime Tracking | [Link](http://www.roboticsproceedings.org/rss10/p14.html) |
-| Mike | 9 Oct | Confidence Sets for Fine-Grained Categorization and Plant Species Identification | [link.springer.com/article/10.1007/s11263-014-0743-3](http://link.springer.com/article/10.1007/s11263-014-0743-3) |
+| Mike | 9 Oct | Confidence Sets for Fine-Grained Categorization and Plant Species Identification | [Link](http://link.springer.com/article/10.1007/s11263-014-0743-3) |
 | Don | 25 Sept | Eyeglasses-free Display: Towards Correcting Visual Aberrations with Computational Light Field Displays | [Link](http://dl.acm.org/citation.cfm?id=2601122) |
 | Dushyant | 18 Sept | From Large Scale Image Categorization to Entry-Level Categories | [[Link to publication](http://www.tamaraberg.com/papers/entrylevel.pdf)] |
 | Martin | 28 August | FicTrac: A visual method for tracking spherical motion and generating fictive animal paths | [[Link to publication](http://www.sciencedirect.com/science/article/pii/S0165027014000211)] |
@@ -474,7 +459,7 @@ Alexandre Cardaillac (alexandre dot cardaillac at sydney dot edu dot au)
 | Michael B | 13 Feb | On Taxonomies for Multi-class Image Categorization by Binder, Alexander; Müller, Klaus-Robert; Kawanabe, Motoaki | [PDF](https://australiancentreforrobotics.atlassian.net/wiki/download/attachments/8028179/2012_IJCV_Binder_On_Taxonomies_for_Multi-class_Image_Categorization.pdf?version=1&modificationDate=1487148401000&cacheVersion=1&api=v2) |
 | Calvin | 6 Feb | A Visual Vocabulary for Flower Classification by Nilsback, M-E. and Zisserman, A. | [PDF](http://eprints.pascal-network.org/archive/00002116/01/nilsback06.pdf) |
 | Troy | 30 Jan | Piecewise Rigid Scene Flow | [PDF](http://www.cv-foundation.org/openaccess/content_iccv_2013/papers/Vogel_Piecewise_Rigid_Scene_2013_ICCV_paper.pdf) |
-| Alastair | 23 Jan | [PDF](https://www.cs.princeton.edu/~blei/papers/WangBleiFeiFei2009.pdf), [Code](http://www.cs.cmu.edu/~chongw/slda/) |
+| Alastair | 23 Jan | Simultaneous Image Classification and Annotation | [PDF](https://www.cs.princeton.edu/~blei/papers/WangBleiFeiFei2009.pdf), [Code](http://www.cs.cmu.edu/~chongw/slda/) |
 
 #### 2013
 
