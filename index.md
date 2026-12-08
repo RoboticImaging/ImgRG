@@ -224,94 +224,94 @@ The meetings are held once a week (day and time subject to change depending on a
 
 | Date | Presenter | Paper Title | Related Link |  
 | ---------| ----------- | ---------| ----------- |
-| 30.01.2023 | Ryan | Depth360: Self-supervised Learning for Monocular Depth Estimation using Learnable Camera Distortion Model   | [link](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9981751)    |
-| 06.02.2023 | Jack | DensePose From WiFi | [link](https://arxiv.org/abs/2301.00250)    |
-| 13.02.2023 | Georgie  | Revisiting Classifier: Transferring Vision-Language Models for Video Recognition    | [link](https://arxiv.org/abs/2207.01297)    |
-| 20.02.2023 | Mitch    | Point-E: A System for Generating 3D Point Clouds from Complex Prompts   | [link](https://arxiv.org/abs/2212.08751)    |
-| 27.02.2023 | Oliver   | Realistic Real-Time Simulation of RGB and Depth Sensors for Dynamic Scenarios using Augmented Image Based Rendering | [link](https://ieeexplore.ieee.org/abstract/document/9982014)   |
-| 06.03.2023 | Don  | WaterNeRF: Neural Radiance Fields for Underwater Scenes | [link](https://arxiv.org/abs/2209.13091)    |
-| 13.03.2023 | All  | ChatGPT Papers  | [link](https://docs.google.com/spreadsheets/d/1mN2w0FnjwN2KizSHm236obIW_tHhC6BmYCkR84bNwdg/edit?usp=sharing)    |
-| 20.03.2023 | Heather  | PSENet: Progressive Self-Enhancement Network for Unsupervised Extreme-Light Image Enhancement   | [link](https://www.computer.org/csdl/proceedings-article/wacv/2023/934600b756/1KxUrXEXues)  |
-| 27.03.2023 | Danish   | Dual-Shutter Optical Vibration Sensing  | [link](https://openaccess.thecvf.com/content/CVPR2022/papers/Sheinin_Dual-Shutter_Optical_Vibration_Sensing_CVPR_2022_paper.pdf)    |
-| 17.04.2023 | Nikolai  | Segment Anything    | [link](https://arxiv.org/pdf/2304.02643.pdf)    |
-| 24.04.2023 | Avie | 3D Line Mapping Revisited   | [link](http://b1ueber2y.me/projects/LIMAP/limap.pdf)    |
-| 01.05.2023 | Ryan | Implicit Neural Head Synthesis via Controllable Local Deformation Fields    | [link](https://arxiv.org/abs/2304.11113)    |
-| 08.05.2023 | Suraj    | Masked Autoencoders Are Scalable Vision Learners    | [link](http://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf)    |
-| 15.05.2023 | Bhargava | Circular Causation, Circular Cognition: A Tour Around Some Common Confusions    | [link](https://direct.mit.edu/artl/article-pdf/25/4/334/1896278/artl_a_00300.pdf)   |
-| 22.05.2023 | All  | ICRA Week   | [link](https://docs.google.com/spreadsheets/d/1m_vcZZ3nTwOTMjQgJAiiOzusGFv5ZW9Ttbh4KNSqQoQ/edit?usp=sharing)    |
-| 31.07.2023 | Oliver   | The Differentiable Lens: Compound Lens Search over Glass Surfaces and Materials for Object Detection    | [link](https://openaccess.thecvf.com/content/CVPR2023/papers/Cote_The_Differentiable_Lens_Compound_Lens_Search_Over_Glass_Surfaces_and_CVPR_2023_paper.pdf)     |
-| 08.08.2023 | Jack | 3D Gaussian Splatting for Real-Time Radiance Field Rendering    | [link](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf)  |
-| 15.08.2023 | All  | CVPR Week   | [link](https://docs.google.com/spreadsheets/d/1i9sQo_DjgSBh7cxFD2acQlS2dRITuYU12PGdm_cpXyA/edit?usp=sharing)    |
-| 29.08.2023 | Ryan | Perspective Fields for Single Image Camera Calibration  | [link](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://openaccess.thecvf.com/content/CVPR2023/papers/Jin_Perspective_Fields_for_Single_Image_Camera_Calibration_CVPR_2023_paper.pdf&ved=2ahUKEwiZ547Jt9SFAxX83TgGHcZFAmIQFnoECBUQAQ&usg=AOvVaw0AfMRFjvTCAP0nez3tnwzT) |
-| 12.09.2023 | Danish   | Structured Light Patterns   | [link](https://openaccess.thecvf.com/content_cvpr_2018/html/Mirdehghan_Optimal_Structured_Light_CVPR_2018_paper.html)   |
-| 19.09.2023 | Video    | Gaussian Splatting Author Video |     |
-| 10.10.2023 | All  | IROS Week   | [link](https://docs.google.com/spreadsheets/d/1nqtU_RZaBfcfqUrj7SRA4Xn1BGsSh6b0sicMCdbTicI/edit?usp=sharing)    |
-| 24.10.2023 | Alex | A Revised Underwater Image Formation Mode   | [link](https://openaccess.thecvf.com/content_cvpr_2018/papers/Akkaynak_A_Revised_Underwater_CVPR_2018_paper.pdf)    |
-| 07.11.2023 | Bhargava | Morphological Evolution of Physical Robots through Model-Free Phenotype Development | [link](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0128444&xid=17259,15700021,15700124,15700186,15700190,15700201,15700248)   |
 | 05.12.2023 | All  | ImgRG Retrospective | [link](https://docs.google.com/spreadsheets/d/1meXm89N0TnqWeTl1r6dlXBuwp_x-4JO-RJPosco7s2I/edit?usp=sharing)    |
+| 07.11.2023 | Bhargava | Morphological Evolution of Physical Robots through Model-Free Phenotype Development | [link](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0128444&xid=17259,15700021,15700124,15700186,15700190,15700201,15700248)   |
+| 24.10.2023 | Alex | A Revised Underwater Image Formation Mode   | [link](https://openaccess.thecvf.com/content_cvpr_2018/papers/Akkaynak_A_Revised_Underwater_CVPR_2018_paper.pdf)    |
+| 10.10.2023 | All  | IROS Week   | [link](https://docs.google.com/spreadsheets/d/1nqtU_RZaBfcfqUrj7SRA4Xn1BGsSh6b0sicMCdbTicI/edit?usp=sharing)    |
+| 19.09.2023 | Video    | Gaussian Splatting Author Video |     |
+| 12.09.2023 | Danish   | Structured Light Patterns   | [link](https://openaccess.thecvf.com/content_cvpr_2018/html/Mirdehghan_Optimal_Structured_Light_CVPR_2018_paper.html)   |
+| 29.08.2023 | Ryan | Perspective Fields for Single Image Camera Calibration  | [link](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://openaccess.thecvf.com/content/CVPR2023/papers/Jin_Perspective_Fields_for_Single_Image_Camera_Calibration_CVPR_2023_paper.pdf&ved=2ahUKEwiZ547Jt9SFAxX83TgGHcZFAmIQFnoECBUQAQ&usg=AOvVaw0AfMRFjvTCAP0nez3tnwzT) |
+| 15.08.2023 | All  | CVPR Week   | [link](https://docs.google.com/spreadsheets/d/1i9sQo_DjgSBh7cxFD2acQlS2dRITuYU12PGdm_cpXyA/edit?usp=sharing)    |
+| 08.08.2023 | Jack | 3D Gaussian Splatting for Real-Time Radiance Field Rendering    | [link](https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_low.pdf)  |
+| 31.07.2023 | Oliver   | The Differentiable Lens: Compound Lens Search over Glass Surfaces and Materials for Object Detection    | [link](https://openaccess.thecvf.com/content/CVPR2023/papers/Cote_The_Differentiable_Lens_Compound_Lens_Search_Over_Glass_Surfaces_and_CVPR_2023_paper.pdf)     |
+| 22.05.2023 | All  | ICRA Week   | [link](https://docs.google.com/spreadsheets/d/1m_vcZZ3nTwOTMjQgJAiiOzusGFv5ZW9Ttbh4KNSqQoQ/edit?usp=sharing)    |
+| 15.05.2023 | Bhargava | Circular Causation, Circular Cognition: A Tour Around Some Common Confusions    | [link](https://direct.mit.edu/artl/article-pdf/25/4/334/1896278/artl_a_00300.pdf)   |
+| 08.05.2023 | Suraj    | Masked Autoencoders Are Scalable Vision Learners    | [link](http://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf)    |
+| 01.05.2023 | Ryan | Implicit Neural Head Synthesis via Controllable Local Deformation Fields    | [link](https://arxiv.org/abs/2304.11113)    |
+| 24.04.2023 | Avie | 3D Line Mapping Revisited   | [link](http://b1ueber2y.me/projects/LIMAP/limap.pdf)    |
+| 17.04.2023 | Nikolai  | Segment Anything    | [link](https://arxiv.org/pdf/2304.02643.pdf)    |
+| 27.03.2023 | Danish   | Dual-Shutter Optical Vibration Sensing  | [link](https://openaccess.thecvf.com/content/CVPR2022/papers/Sheinin_Dual-Shutter_Optical_Vibration_Sensing_CVPR_2022_paper.pdf)    |
+| 20.03.2023 | Heather  | PSENet: Progressive Self-Enhancement Network for Unsupervised Extreme-Light Image Enhancement   | [link](https://www.computer.org/csdl/proceedings-article/wacv/2023/934600b756/1KxUrXEXues)  |
+| 13.03.2023 | All  | ChatGPT Papers  | [link](https://docs.google.com/spreadsheets/d/1mN2w0FnjwN2KizSHm236obIW_tHhC6BmYCkR84bNwdg/edit?usp=sharing)    |
+| 06.03.2023 | Don  | WaterNeRF: Neural Radiance Fields for Underwater Scenes | [link](https://arxiv.org/abs/2209.13091)    |
+| 27.02.2023 | Oliver   | Realistic Real-Time Simulation of RGB and Depth Sensors for Dynamic Scenarios using Augmented Image Based Rendering | [link](https://ieeexplore.ieee.org/abstract/document/9982014)   |
+| 20.02.2023 | Mitch    | Point-E: A System for Generating 3D Point Clouds from Complex Prompts   | [link](https://arxiv.org/abs/2212.08751)    |
+| 13.02.2023 | Georgie  | Revisiting Classifier: Transferring Vision-Language Models for Video Recognition    | [link](https://arxiv.org/abs/2207.01297)    |
+| 06.02.2023 | Jack | DensePose From WiFi | [link](https://arxiv.org/abs/2301.00250)    |
+| 30.01.2023 | Ryan | Depth360: Self-supervised Learning for Monocular Depth Estimation using Learnable Camera Distortion Model   | [link](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9981751)    |
 
 ### 2022
 
 | Date | Presenter | Paper Title | Related Link |  
 | ---------| ----------- | ---------| ----------- |
-| 04.02.2022 | Dr. Liyang | Learning One-Shot View Planning via Set Covering for Unknown Object Reconstruction | [link](https://ieeexplore.ieee.org/document/9670705) |
-| 25.02.2022 | Darren Tsai | Canonical Capsules: Self-Supervised Capsules in Canonical Pose | [link](https://canonical-capsules.github.io/resources/CanonicalCapsulesNeurIPS2021.pdf) |
-| 04.03.2022 | Georgia | Multiview Transformers for Video Recognition | [link](https://arxiv.org/pdf/2201.04288v2.pdf) |
-| 07.03.2022 | Avie | Implicit Neural Representations with Periodic Activation Functions  | [link](https://proceedings.neurips.cc/paper/2020/file/53c04118df112c13a8c34b38343b9c10-Paper.pdf) |
-| 14.03.2022 | Ryan | SEAL: Self-supervised Embodied Active Learning | [link](https://devendrachaplot.github.io/papers/neurips21_seal.pdf) |
-| 21.03.2022 | Jack | Pixel-Perfect Structure-from-Motion with Featuremetric Refinement | [link](https://openaccess.thecvf.com/content/ICCV2021/papers/Lindenberger_Pixel-Perfect_Structure-From-Motion_With_Featuremetric_Refinement_ICCV_2021_paper.pdf) |
-| 28.03.2022 | Dr. Stephany  | EfficientPS: Efficient Panoptic Segmentation | [link](https://arxiv.org/abs/2004.02307) |
-| 01.04.2022 | Ziting | In-Place Scene Labelling and Understanding with Implicit Scene Representation | [link](https://arxiv.org/abs/2103.15875) |
-| 11.04.2022 | Feiyu | Meta Pseudo Labels | [link](https://openaccess.thecvf.com/content/CVPR2021/papers/Pham_Meta_Pseudo_Labels_CVPR_2021_paper.pdf) |
-| 09.05.2022 | Heather | Siamese Transformer Pyramid Networks for Real-Time UAV Tracking | [link](https://openaccess.thecvf.com/content/WACV2022/html/Xing_Siamese_Transformer_Pyramid_Networks_for_Real-Time_UAV_Tracking_WACV_2022_paper.html) |
-| 06.06.2022 | Mitch | Fourier Features Let Networks Learn High Frequency Functions in Low Dimensional Domains | [link](https://proceedings.neurips.cc/paper/2020/file/55053683268957697aa39fba6f231c68-Paper.pdf) <br/> [link](https://bmild.github.io/fourfeat/) |
-| 13.06.2022 | Liyang | QuadricSLAM: Dual Quadrics from Object Detections as Landmarks in Object-oriented SLAM | [link](https://ieeexplore.ieee.org/document/8440105) |
-| 20.06.2022 | 2-Minute Papers | A round of two minute papers where everyone brings a couple papers to briefly present | [link](https://docs.google.com/spreadsheets/d/1QpGbUnLCfxU6MiKGZK8vDq3byWXYBsTQwSc9worlqrE/edit?usp=sharing)|
-| 04.07.2022 | Avie | Dancing under the stars: video denoising in starlight | [link](http://arxiv.org/abs/2204.04210) |
-| 11.07.2022 | Ryan | Self-Calibrating Neural Radiance Fields | [link](https://arxiv.org/abs/2108.13826 ) <br/> [link](https://postech-cvlab.github.io/SCNeRF/) |
-| 18.07.2022 | Jack | Gravitationally Lensed Black Hole Emission Tomography | [link](http://imaging.cms.caltech.edu/bhnerf/CVPR2022_main.pdf) |
-| 25.07.2022 | Georgia | Vision GNN: An Image is Worth Graph of Nodes    | [link](https://arxiv.org/abs/2206.00272)    |
-| 01.08.2022 | Ziting  | Panoptic NeRF: 3D-to-2D Label Transfer for Panoptic Urban Scene Segmentation    | [link](https://arxiv.org/abs/2203.15224)    |
-| 08.08.2022 | Feiyu   | A Fine-Grained Analysis on Distribution Shift   | [link](https://openreview.net/pdf?id=Dl4LetuLdyK)   |
-| 15.08.2022 | Avie    | R2D2: Repeatable and Reliable Detector and Descriptor   | [link](https://europe.naverlabs.com/research/publications/r2d2-reliable-and-repeatable-detectors-and-descriptors-for-joint-sparse-local-keypoint-detection-and-feature-extraction/) |
-| 22.08.2022 | Darren  | Multi-Target Domain Adaptation with Collaborative Consistency Learning  | [link](https://openaccess.thecvf.com/content/CVPR2021/papers/Isobe_Multi-Target_Domain_Adaptation_With_Collaborative_Consistency_Learning_CVPR_2021_paper.pdf)  |
-| 29.08.2022 | Ryan    | Acquiring a Dynamic Light Field through a Single-Shot Coded Image   | [link](https://openaccess.thecvf.com/content/CVPR2022/papers/Mizuno_Acquiring_a_Dynamic_Light_Field_Through_a_Single-Shot_Coded_Image_CVPR_2022_paper.pdf)  |
-| 19.09.2022 | Heather | CodedStereo: Learned Phase Masks for Large Depth-of-field Stereo    | [link](https://openaccess.thecvf.com/content/CVPR2021/html/Tan_CodedStereo_Learned_Phase_Masks_for_Large_Depth-of-Field_Stereo_CVPR_2021_paper.html)    |
-| 26.09.2022 | Jack    | Refactoring ISP for High-Level Vision Tasks | [link](https://ieeexplore.ieee.org/document/9812052)    |
-| 10.10.2022 | Ryan    | BEVFormer: Learning Bird’s-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers | [link](https://arxiv.org/pdf/2203.17270.pdf)    |
-| 17.10.2022 | Ziting  | Panoptic Neural Fields: A Semantic Object-Aware Neural Scene Representation | [link](https://openaccess.thecvf.com/content/CVPR2022/papers/Kundu_Panoptic_Neural_Fields_A_Semantic_Object-Aware_Neural_Scene_Representation_CVPR_2022_paper.pdf)  |
-| 31.10.2022 | All | IROS Week   | [link](https://protect-au.mimecast.com/s/u4IBCE8wmrtWV5MQzFNlzJh?domain=docs.google.com)    |
-| 07.11.2022 | Oliver  | Noise2NoiseFlow: Realistic Camera Noise Modeling Without Clean Images   | [link](https://openaccess.thecvf.com/content/CVPR2022/papers/Maleky_Noise2NoiseFlow_Realistic_Camera_Noise_Modeling_Without_Clean_Images_CVPR_2022_paper.pdf)   |
-| 14.11.2022 | Georgia | Disentangled Representation Learning    | [link](https://protect-au.mimecast.com/s/Kqv0Cnx1jniGBkNmNfJ0ISs?domain=deepmind.com)   |
-| 22.11.2022 | Liyang  | VINS-Mono: A Robust and Versatile Monocular Visual-Inertial State Estimator | [link](https://ieeexplore.ieee.org/document/8421746)    |
 | 28.11.2022 | All | Top Papers  | [link](https://protect-au.mimecast.com/s/x7QBCVARKgClyw5y1tGgrDb?domain=docs.google.com)    |
+| 22.11.2022 | Liyang  | VINS-Mono: A Robust and Versatile Monocular Visual-Inertial State Estimator | [link](https://ieeexplore.ieee.org/document/8421746)    |
+| 14.11.2022 | Georgia | Disentangled Representation Learning    | [link](https://protect-au.mimecast.com/s/Kqv0Cnx1jniGBkNmNfJ0ISs?domain=deepmind.com)   |
+| 07.11.2022 | Oliver  | Noise2NoiseFlow: Realistic Camera Noise Modeling Without Clean Images   | [link](https://openaccess.thecvf.com/content/CVPR2022/papers/Maleky_Noise2NoiseFlow_Realistic_Camera_Noise_Modeling_Without_Clean_Images_CVPR_2022_paper.pdf)   |
+| 31.10.2022 | All | IROS Week   | [link](https://protect-au.mimecast.com/s/u4IBCE8wmrtWV5MQzFNlzJh?domain=docs.google.com)    |
+| 17.10.2022 | Ziting  | Panoptic Neural Fields: A Semantic Object-Aware Neural Scene Representation | [link](https://openaccess.thecvf.com/content/CVPR2022/papers/Kundu_Panoptic_Neural_Fields_A_Semantic_Object-Aware_Neural_Scene_Representation_CVPR_2022_paper.pdf)  |
+| 10.10.2022 | Ryan    | BEVFormer: Learning Bird’s-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers | [link](https://arxiv.org/pdf/2203.17270.pdf)    |
+| 26.09.2022 | Jack    | Refactoring ISP for High-Level Vision Tasks | [link](https://ieeexplore.ieee.org/document/9812052)    |
+| 19.09.2022 | Heather | CodedStereo: Learned Phase Masks for Large Depth-of-field Stereo    | [link](https://openaccess.thecvf.com/content/CVPR2021/html/Tan_CodedStereo_Learned_Phase_Masks_for_Large_Depth-of-Field_Stereo_CVPR_2021_paper.html)    |
+| 29.08.2022 | Ryan    | Acquiring a Dynamic Light Field through a Single-Shot Coded Image   | [link](https://openaccess.thecvf.com/content/CVPR2022/papers/Mizuno_Acquiring_a_Dynamic_Light_Field_Through_a_Single-Shot_Coded_Image_CVPR_2022_paper.pdf)  |
+| 22.08.2022 | Darren  | Multi-Target Domain Adaptation with Collaborative Consistency Learning  | [link](https://openaccess.thecvf.com/content/CVPR2021/papers/Isobe_Multi-Target_Domain_Adaptation_With_Collaborative_Consistency_Learning_CVPR_2021_paper.pdf)  |
+| 15.08.2022 | Avie    | R2D2: Repeatable and Reliable Detector and Descriptor   | [link](https://europe.naverlabs.com/research/publications/r2d2-reliable-and-repeatable-detectors-and-descriptors-for-joint-sparse-local-keypoint-detection-and-feature-extraction/) |
+| 08.08.2022 | Feiyu   | A Fine-Grained Analysis on Distribution Shift   | [link](https://openreview.net/pdf?id=Dl4LetuLdyK)   |
+| 01.08.2022 | Ziting  | Panoptic NeRF: 3D-to-2D Label Transfer for Panoptic Urban Scene Segmentation    | [link](https://arxiv.org/abs/2203.15224)    |
+| 25.07.2022 | Georgia | Vision GNN: An Image is Worth Graph of Nodes    | [link](https://arxiv.org/abs/2206.00272)    |
+| 18.07.2022 | Jack | Gravitationally Lensed Black Hole Emission Tomography | [link](http://imaging.cms.caltech.edu/bhnerf/CVPR2022_main.pdf) |
+| 11.07.2022 | Ryan | Self-Calibrating Neural Radiance Fields | [link](https://arxiv.org/abs/2108.13826 ) <br/> [link](https://postech-cvlab.github.io/SCNeRF/) |
+| 04.07.2022 | Avie | Dancing under the stars: video denoising in starlight | [link](http://arxiv.org/abs/2204.04210) |
+| 20.06.2022 | 2-Minute Papers | A round of two minute papers where everyone brings a couple papers to briefly present | [link](https://docs.google.com/spreadsheets/d/1QpGbUnLCfxU6MiKGZK8vDq3byWXYBsTQwSc9worlqrE/edit?usp=sharing)|
+| 13.06.2022 | Liyang | QuadricSLAM: Dual Quadrics from Object Detections as Landmarks in Object-oriented SLAM | [link](https://ieeexplore.ieee.org/document/8440105) |
+| 06.06.2022 | Mitch | Fourier Features Let Networks Learn High Frequency Functions in Low Dimensional Domains | [link](https://proceedings.neurips.cc/paper/2020/file/55053683268957697aa39fba6f231c68-Paper.pdf) <br/> [link](https://bmild.github.io/fourfeat/) |
+| 09.05.2022 | Heather | Siamese Transformer Pyramid Networks for Real-Time UAV Tracking | [link](https://openaccess.thecvf.com/content/WACV2022/html/Xing_Siamese_Transformer_Pyramid_Networks_for_Real-Time_UAV_Tracking_WACV_2022_paper.html) |
+| 11.04.2022 | Feiyu | Meta Pseudo Labels | [link](https://openaccess.thecvf.com/content/CVPR2021/papers/Pham_Meta_Pseudo_Labels_CVPR_2021_paper.pdf) |
+| 01.04.2022 | Ziting | In-Place Scene Labelling and Understanding with Implicit Scene Representation | [link](https://arxiv.org/abs/2103.15875) |
+| 28.03.2022 | Dr. Stephany  | EfficientPS: Efficient Panoptic Segmentation | [link](https://arxiv.org/abs/2004.02307) |
+| 21.03.2022 | Jack | Pixel-Perfect Structure-from-Motion with Featuremetric Refinement | [link](https://openaccess.thecvf.com/content/ICCV2021/papers/Lindenberger_Pixel-Perfect_Structure-From-Motion_With_Featuremetric_Refinement_ICCV_2021_paper.pdf) |
+| 14.03.2022 | Ryan | SEAL: Self-supervised Embodied Active Learning | [link](https://devendrachaplot.github.io/papers/neurips21_seal.pdf) |
+| 07.03.2022 | Avie | Implicit Neural Representations with Periodic Activation Functions  | [link](https://proceedings.neurips.cc/paper/2020/file/53c04118df112c13a8c34b38343b9c10-Paper.pdf) |
+| 04.03.2022 | Georgia | Multiview Transformers for Video Recognition | [link](https://arxiv.org/pdf/2201.04288v2.pdf) |
+| 25.02.2022 | Darren Tsai | Canonical Capsules: Self-Supervised Capsules in Canonical Pose | [link](https://canonical-capsules.github.io/resources/CanonicalCapsulesNeurIPS2021.pdf) |
+| 04.02.2022 | Dr. Liyang | Learning One-Shot View Planning via Set Covering for Unknown Object Reconstruction | [link](https://ieeexplore.ieee.org/document/9670705) |
 
 ### 2021
 
 | Date | Presenter | Paper Title | Related Link |  
 | ---------| ----------- | ---------| ----------- |
-| 16.07.2021 | Reboot Meeting | 2-3 minutes presentation by each member <br/> *Dr. Don* - FreeCam3D: Snapshot Structured Light 3D with Freely-Moving Cameras <br/> *Dr. Mitch* - Training Deep Networks with Synthetic Data: Bridging the Reality Gap by Domain Randomization <br /> *Dr. Teja* - Boosting Monocular Depth Estimation Models to High-Resolution via Content-Adaptive Multi-Resolution Merging <br />  *Jacob* - Modeling and correction of multipath interference in time of flight cameras <br/> *Ryan* - 3D imaging from multipath temporal echoes <br/>  *Will* - Sparse Hyperspectral Unmixing Based on Constrained lp - l2 Optimization <br />  *Ziting* - Low-Regret Active learning <br/> *Other presenters: Jesse, Liu, Avie* | [link](http://imagesci.ece.cmu.edu/files/paper/2020/FreeCam3D_ECCV20.pdf) <br/> [link](https://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w14/Tremblay_Training_Deep_Networks_CVPR_2018_paper.pdf) <br/> [link](http://yaksoy.github.io/papers/CVPR21-HighResDepth.pdf) <br/>  [link](https://www.sciencedirect.com/science/article/abs/pii/S0262885613001650) <br/> [link](https://arxiv.org/abs/2104.02822) <br /> [link](https://arxiv.org/abs/2011.09284) <br/> [link](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6423206) <br/> |
-| 23.07.2021 | Dr. Teja | Back to the Feature: Learning Robust Camera Localization from Pixels to Pose | [link](https://psarlin.com/pixloc/) |
-| 30.07.2021 | Dr. Mitch | MBA-VO: Motion Blur Aware Visual Odometry | [link](https://arxiv.org/pdf/2103.13684.pdf) |
-| 06.08.2021 | Jesse | CodeMapping: Real-Time Dense Mapping for Sparse SLAM using Compact Scene Representations | [link](https://arxiv.org/pdf/2107.08994.pdf) |
-| 13.08.2021 | Ryan |  Data-Uncertainty Guided Multi-Phase Learning for Semi-Supervised Object Detection | [link](https://openaccess.thecvf.com/content/CVPR2021/papers/Wang_Data-Uncertainty_Guided_Multi-Phase_Learning_for_Semi-Supervised_Object_Detection_CVPR_2021_paper.pdf) |
-| 20.08.2021 | Jacob | Wave-based Non-Line-of-Sight Imaging using Fast f-k Migration | [link](https://dl.acm.org/doi/pdf/10.1145/3306346.3322937) |
-| 27.08.2021 | Umar | Hypercorrelation Squeeze for Few-Shot Segmentation | [link](https://arxiv.org/pdf/2104.01538.pdf) |
-| 03.09.2021 | Dr. Don | Privacy-Preserving Action Recognition using Coded Aperture Videos | [link](https://arxiv.org/pdf/1902.09085.pdf) |
-| 10.09.2021 | Liu | Building 3D Object Models during Manipulation by Reconstruction-Aware Trajectory Optimization | [link](https://arxiv.org/pdf/1905.03907.pdf) |
-| 17.09.2021 | Will | Motion Adaptive Deblurring with Single-Photon Cameras | [link](https://arxiv.org/abs/2012.07931) |
-| 24.09.2021 | Ziting | Exploring Simple Siamese Representation Learning | [link](https://openaccess.thecvf.com/content/CVPR2021/papers/Chen_Exploring_Simple_Siamese_Representation_Learning_CVPR_2021_paper.pdf) |
-| 01.10.2021 | IROS 2021 Conference Week | - | - |
-| 08.10.2021 | Heather | Deep RGB-D Saliency Detection with Depth-Sensitive Attention and AutomaticMulti-Modal Fusion | [link](https://openaccess.thecvf.com/content/CVPR2021/html/Sun_Deep_RGB-D_Saliency_Detection_With_Depth-Sensitive_Attention_and_Automatic_Multi-Modal_CVPR_2021_paper.html) |
-| 15.10.2021 | Avie | Defocus Map Estimation and Deblurring from a Single Dual-Pixel Image | [link](https://imaging.cs.cmu.edu/dual_pixels/assets/dual_pixel_ICCV_2021.pdf) |
-| 22.10.2021 | Dr. Mehala | MaskFlownet: Asymmetric Feature Matching with Learnable Occlusion Mask | [link](https://arxiv.org/abs/2003.10955) |
-| 29.10.2021 | Bring your Favourite Paper Session | 3-4 minutes presentation by each member <br/> *Dr.Don* - Light Field Networks: Neural Scene Representations with Single-Evaluation Rendering <br/> *Dr. Liyang* - Skeleton-Based Action Recognition with Directed Graph Neural Networks <br/> *Heather* - Underwater Image Processing by an Adversarial Network with Feedback Control <br/> *Ryan* - Deep Semantic Segmentation at the Edge for Autonomous Navigation in Vineyard Rows <br/> *Avie* - Time-Travel Rephotography | [link](https://vsitzmann.github.io/lfns/) <br/> [link](https://arxiv.org/pdf/1801.07455.pdf) <br/> [link](https://openaccess.thecvf.com/content_CVPR_2019/papers/Shi_Skeleton-Based_Action_Recognition_With_Directed_Graph_Neural_Networks_CVPR_2019_paper.pdf) <br/> [link](https://link.springer.com/chapter/10.1007/978-3-030-60633-6_38) <br/> [link](https://arxiv.org/abs/2107.00700) <br/> [link](https://time-travel-rephotography.github.io/#) <br/> |
-| 05.11.2021 | Avie | Matching in the Dark: A Dataset for Matching Image Pairs of Low-light Scenes | [link](https://openaccess.thecvf.com/content/ICCV2021/papers/Song_Matching_in_the_Dark_A_Dataset_for_Matching_Image_Pairs_ICCV_2021_paper.pdf) |
-| 12.11.2021 | Dr. Jasper | An image is worth 16x16 words: Transformers for image recognition at scale | [link](https://openreview.net/forum?id=YicbFdNTTy) |
-| 19.11.2021 | Ziting | Iterative Teaching by Label Synthesis | [link](https://papers.nips.cc/paper/2021/file/b5488aeff42889188d03c9895255cecc-Paper.pdf) |
-| 26.11.2021 | Ryan | NeRF in the Wild: Neural Radiance Fields for Unconstrained Photo Collections | [link](https://openaccess.thecvf.com/content/CVPR2021/papers/Martin-Brualla_NeRF_in_the_Wild_Neural_Radiance_Fields_for_Unconstrained_Photo_CVPR_2021_paper.pdf) |
-| 03.12.2021 | Heather | Swin Transformer: Hierarchical Vision Transformer Using Shifted Windows | [link](https://openaccess.thecvf.com/content/ICCV2021/html/Liu_Swin_Transformer_Hierarchical_Vision_Transformer_Using_Shifted_Windows_ICCV_2021_paper.html) |
 | 10.12.2021 | Dr. Don | Communal Retrospective Session | - |
+| 03.12.2021 | Heather | Swin Transformer: Hierarchical Vision Transformer Using Shifted Windows | [link](https://openaccess.thecvf.com/content/ICCV2021/html/Liu_Swin_Transformer_Hierarchical_Vision_Transformer_Using_Shifted_Windows_ICCV_2021_paper.html) |
+| 26.11.2021 | Ryan | NeRF in the Wild: Neural Radiance Fields for Unconstrained Photo Collections | [link](https://openaccess.thecvf.com/content/CVPR2021/papers/Martin-Brualla_NeRF_in_the_Wild_Neural_Radiance_Fields_for_Unconstrained_Photo_CVPR_2021_paper.pdf) |
+| 19.11.2021 | Ziting | Iterative Teaching by Label Synthesis | [link](https://papers.nips.cc/paper/2021/file/b5488aeff42889188d03c9895255cecc-Paper.pdf) |
+| 12.11.2021 | Dr. Jasper | An image is worth 16x16 words: Transformers for image recognition at scale | [link](https://openreview.net/forum?id=YicbFdNTTy) |
+| 05.11.2021 | Avie | Matching in the Dark: A Dataset for Matching Image Pairs of Low-light Scenes | [link](https://openaccess.thecvf.com/content/ICCV2021/papers/Song_Matching_in_the_Dark_A_Dataset_for_Matching_Image_Pairs_ICCV_2021_paper.pdf) |
+| 29.10.2021 | Bring your Favourite Paper Session | 3-4 minutes presentation by each member <br/> *Dr.Don* - Light Field Networks: Neural Scene Representations with Single-Evaluation Rendering <br/> *Dr. Liyang* - Skeleton-Based Action Recognition with Directed Graph Neural Networks <br/> *Heather* - Underwater Image Processing by an Adversarial Network with Feedback Control <br/> *Ryan* - Deep Semantic Segmentation at the Edge for Autonomous Navigation in Vineyard Rows <br/> *Avie* - Time-Travel Rephotography | [link](https://vsitzmann.github.io/lfns/) <br/> [link](https://arxiv.org/pdf/1801.07455.pdf) <br/> [link](https://openaccess.thecvf.com/content_CVPR_2019/papers/Shi_Skeleton-Based_Action_Recognition_With_Directed_Graph_Neural_Networks_CVPR_2019_paper.pdf) <br/> [link](https://link.springer.com/chapter/10.1007/978-3-030-60633-6_38) <br/> [link](https://arxiv.org/abs/2107.00700) <br/> [link](https://time-travel-rephotography.github.io/#) <br/> |
+| 22.10.2021 | Dr. Mehala | MaskFlownet: Asymmetric Feature Matching with Learnable Occlusion Mask | [link](https://arxiv.org/abs/2003.10955) |
+| 15.10.2021 | Avie | Defocus Map Estimation and Deblurring from a Single Dual-Pixel Image | [link](https://imaging.cs.cmu.edu/dual_pixels/assets/dual_pixel_ICCV_2021.pdf) |
+| 08.10.2021 | Heather | Deep RGB-D Saliency Detection with Depth-Sensitive Attention and AutomaticMulti-Modal Fusion | [link](https://openaccess.thecvf.com/content/CVPR2021/html/Sun_Deep_RGB-D_Saliency_Detection_With_Depth-Sensitive_Attention_and_Automatic_Multi-Modal_CVPR_2021_paper.html) |
+| 01.10.2021 | IROS 2021 Conference Week | - | - |
+| 24.09.2021 | Ziting | Exploring Simple Siamese Representation Learning | [link](https://openaccess.thecvf.com/content/CVPR2021/papers/Chen_Exploring_Simple_Siamese_Representation_Learning_CVPR_2021_paper.pdf) |
+| 17.09.2021 | Will | Motion Adaptive Deblurring with Single-Photon Cameras | [link](https://arxiv.org/abs/2012.07931) |
+| 10.09.2021 | Liu | Building 3D Object Models during Manipulation by Reconstruction-Aware Trajectory Optimization | [link](https://arxiv.org/pdf/1905.03907.pdf) |
+| 03.09.2021 | Dr. Don | Privacy-Preserving Action Recognition using Coded Aperture Videos | [link](https://arxiv.org/pdf/1902.09085.pdf) |
+| 27.08.2021 | Umar | Hypercorrelation Squeeze for Few-Shot Segmentation | [link](https://arxiv.org/pdf/2104.01538.pdf) |
+| 20.08.2021 | Jacob | Wave-based Non-Line-of-Sight Imaging using Fast f-k Migration | [link](https://dl.acm.org/doi/pdf/10.1145/3306346.3322937) |
+| 13.08.2021 | Ryan |  Data-Uncertainty Guided Multi-Phase Learning for Semi-Supervised Object Detection | [link](https://openaccess.thecvf.com/content/CVPR2021/papers/Wang_Data-Uncertainty_Guided_Multi-Phase_Learning_for_Semi-Supervised_Object_Detection_CVPR_2021_paper.pdf) |
+| 06.08.2021 | Jesse | CodeMapping: Real-Time Dense Mapping for Sparse SLAM using Compact Scene Representations | [link](https://arxiv.org/pdf/2107.08994.pdf) |
+| 30.07.2021 | Dr. Mitch | MBA-VO: Motion Blur Aware Visual Odometry | [link](https://arxiv.org/pdf/2103.13684.pdf) |
+| 23.07.2021 | Dr. Teja | Back to the Feature: Learning Robust Camera Localization from Pixels to Pose | [link](https://psarlin.com/pixloc/) |
+| 16.07.2021 | Reboot Meeting | 2-3 minutes presentation by each member <br/> *Dr. Don* - FreeCam3D: Snapshot Structured Light 3D with Freely-Moving Cameras <br/> *Dr. Mitch* - Training Deep Networks with Synthetic Data: Bridging the Reality Gap by Domain Randomization <br /> *Dr. Teja* - Boosting Monocular Depth Estimation Models to High-Resolution via Content-Adaptive Multi-Resolution Merging <br />  *Jacob* - Modeling and correction of multipath interference in time of flight cameras <br/> *Ryan* - 3D imaging from multipath temporal echoes <br/>  *Will* - Sparse Hyperspectral Unmixing Based on Constrained lp - l2 Optimization <br />  *Ziting* - Low-Regret Active learning <br/> *Other presenters: Jesse, Liu, Avie* | [link](http://imagesci.ece.cmu.edu/files/paper/2020/FreeCam3D_ECCV20.pdf) <br/> [link](https://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w14/Tremblay_Training_Deep_Networks_CVPR_2018_paper.pdf) <br/> [link](http://yaksoy.github.io/papers/CVPR21-HighResDepth.pdf) <br/>  [link](https://www.sciencedirect.com/science/article/abs/pii/S0262885613001650) <br/> [link](https://arxiv.org/abs/2104.02822) <br /> [link](https://arxiv.org/abs/2011.09284) <br/> [link](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6423206) <br/> |
 
 
 
@@ -366,122 +366,122 @@ Alexandre Cardaillac (alexandre dot cardaillac at sydney dot edu dot au)
 
 ### Archive
 
-#### 2013
+#### 2016
 
-| Date | Presenter | Paper Title | Related Link | 
+| Presenter | Date | Paper Title | Related Link | 
 | ---------| ----------- | ---------| ----------- |
-| Navid | 3 Oct | Object discovery and segmentation | [paper](https://australiancentreforrobotics.atlassian.net/wiki/download/attachments/8028179/Russell-2006-Multiple_Segmentations_Object_Discovery.pdf?version=1&modificationDate=1487148401000&cacheVersion=1&api=v2)|
-| Tariq | 17 Oct | KAZE Features | [PDF](http://www.doc.ic.ac.uk/~ajd/Publications/alcantarilla_etal_eccv2012.pdf), [Link](http://www.robesafe.com/personal/pablo.alcantarilla/kaze.html), |
-| Zachary | 24 Oct | A Discriminatively Trained, Multiscale, Deformable Part Model | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4587597) |
-| Rishi | 7 Nov | Colour Constancy | [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5986707&tag=1) |
-| Victor | 21 Nov | Visual Tracking | [Link](http://vision.ucsd.edu/~bbabenko/project_miltrack.shtml) |
-
-#### 2014
-
-| Date | Presenter | Paper Title | Related Link | 
-| ---------| ----------- | ---------| ----------- |
-| Alastair | 23 Jan | [PDF](https://www.cs.princeton.edu/~blei/papers/WangBleiFeiFei2009.pdf), [Code](http://www.cs.cmu.edu/~chongw/slda/) |
-| Troy | 30 Jan | Piecewise Rigid Scene Flow | [PDF](http://www.cv-foundation.org/openaccess/content_iccv_2013/papers/Vogel_Piecewise_Rigid_Scene_2013_ICCV_paper.pdf) |
-| Calvin | 6 Feb | A Visual Vocabulary for Flower Classification by Nilsback, M-E. and Zisserman, A. | [PDF](http://eprints.pascal-network.org/archive/00002116/01/nilsback06.pdf) |
-| Michael B | 13 Feb | On Taxonomies for Multi-class Image Categorization by Binder, Alexander; Müller, Klaus-Robert; Kawanabe, Motoaki | [PDF](https://australiancentreforrobotics.atlassian.net/wiki/download/attachments/8028179/2012_IJCV_Binder_On_Taxonomies_for_Multi-class_Image_Categorization.pdf?version=1&modificationDate=1487148401000&cacheVersion=1&api=v2) |
-| Dushyant | 6 Mar | A Bayesian Approach to Multimodal Visual Dictionary Learning by Irie, Go; Liu, Dong; Li, Zhenguo; Chang, Shih-Fu | [PDF](http://www.cv-foundation.org/openaccess/content_cvpr_2013/papers/Irie_A_Bayesian_Approach_2013_CVPR_paper.pdf) |
-| Suchet | 20 Mar | A Survey of Active Learning Algorithms for Supervised Remote Sensing Image Classification. | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=05742970) |
-| Navid | 27 Mar | Integrated Pedestrian and Direction Classification using a Random Decision Forest | [paper](http://wiki.cas.edu.au/cas/standards/images/3/39/PedDetection.pdf "PedDetection.pdf") |
-| Donald | 03 Apr | Motion invariant imaging by means of focal sweep | [paper](http://wiki.cas.edu.au/cas/standards/images/7/73/Znamenskiy2011motion.pdf "Znamenskiy2011motion.pdf") |
-| Rishi | 10 Apr | Hyperspectral imaging | [Link](http://dl.acm.org/citation.cfm?id=2185534) |
-| Victor | 17 Apr | Multi-object tracking | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6619316) |
-| T-Roy | 01 May | Recovering three-dimensional shape around a corner using ultrafast time-of-flight imaging | [[link to publication in usyd library](http://usyd.summon.serialssolutions.com/2.0.0/link/0/eLvHCXMwVZ1LDgJBCESJ8QQmuvYCndC_6WFtnHgAPQA0sPT-S5nEhd6BVNUjgQK4WljwElE0i4ehV_FOGmPRpHBgD_vfGvtHzbcTHOx9htd2f94e6VsGkOZ-jJWGkqmqrEgyiJ3I50BdzSwyb8vMiExkVXBy4bx_crI2R9elSmk9X-AYQG0fbFomkw)] [[pre-publication version](http://www.researchgate.net/publication/221877712_Recovering_three-dimensional_shape_around_a_corner_using_ultrafast_time-of-flight_imaging/file/d912f50f02fb700182.pdf) ] [[supplementary](http://www.nature.com/ncomms/journal/v3/n3/extref/ncomms1747-s1.pdf)][[movie](http://www.nature.com/ncomms/journal/v3/n3/extref/ncomms1747-s2.mov)] |
-| Lloyd | 08 May | Early Detection and classification of Plant Diseases with Support Vector Machines Based on Hyperspectral Reflectance | [[Link to publication on ScienceDirect](http://www.sciencedirect.com/science/article/pii/S0168169910001262)] |
-| Martin | 15 May | Modeling of Tree Branches by Bayesian Network Structure Inference | [[Link to publication](http://diglib.eg.org/EG/DL/PE/3DPVT/3DPVT2010Papers/30_paper022.pdf)] |
-| Marcos | 22 May | Separating Reflective and Fluorescent Components of an Image | [[Link to publication](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5995704)] |
-| Donald | 05 June | Multiplexing for Optimal Lighting | [[link](http://www.cs.columbia.edu/~belhumeur/journal/multiplex-TPAMI20071023.pdf)] |
-| Navid | 12 June | HOGgles: Visualizing Object Detection Features | [[Link to publication](http://www.cv-foundation.org/openaccess/content_iccv_2013/papers/Vondrick_HOGgles_Visualizing_Object_2013_ICCV_paper.pdf)] |
-| Dushyant | 19 June | Learning to Label Aerial Images from Noisy Data, by Mnih, V., and Hinton, G. (2012) | [PDF](http://www.cs.toronto.edu/~fritz/absps/noisy_maps.pdf) |
-| Rishi | 26 June | Intrinsic Scene Properties from a Single RGB-D Image, Barron and Malik (2013) | [PDF](http://www.cs.berkeley.edu/~barron/BarronMalikCVPR2013.pdf) |
-| Suchet | 3 July | Active Learning for Domain Adaptation in the Supervised Classification of Remote Sensing Images | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=06198883) |
-| Troy | 10 July | Sky segmentation with ultraviolet images can be used for navigation | [Link](http://www.roboticsproceedings.org/rss10/p47.html) |
-| Lloyd | 17 July | Hyperspectral Unmixing Overview: Geometrical, Statistical, and Sparse Regression-Based Approaches | [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6200362&tag=1) |
-| Rishi | 14 August | First Person Hyperlapse Videos | [PDF](http://research.microsoft.com/en-us/um/redmond/projects/hyperlapse/paper/hyperlapse.pdf) |
-| Martin | 28 August | FicTrac: A visual method for tracking spherical motion and generating fictive animal paths | [[Link to publication](http://www.sciencedirect.com/science/article/pii/S0165027014000211)] |
-| Dushyant | 18 Sept | From Large Scale Image Categorization to Entry-Level Categories | [[Link to publication](http://www.tamaraberg.com/papers/entrylevel.pdf)] |
-| Don | 25 Sept | Eyeglasses-free Display: Towards Correcting Visual Aberrations with Computational Light Field Displays | [Link](http://dl.acm.org/citation.cfm?id=2601122) |
-| Mike | 9 Oct | Confidence Sets for Fine-Grained Categorization and Plant Species Identification | [link.springer.com/article/10.1007/s11263-014-0743-3](http://link.springer.com/article/10.1007/s11263-014-0743-3) |
-| Victor | 16 Oct | Combining 3D Shape, Color, and Motion for Robust Anytime Tracking | [Link](http://www.roboticsproceedings.org/rss10/p14.html) |
-| Suchet | 23 Oct | Scene parsing with Multiscale Feature Learning, Purity Trees, and Optimal Covers | [PDF](http://pub.clement.farabet.net/icml12.pdf) |
-| Alex | 30 Oct | Dimensionality Reduction of Hyperspectral Images Based on Robust Spatial Information Using Locally Linear Embedding | This paper (Fang et al, 2014): [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6779602&tag=1) <br>Original LLE paper (Roweis & Saul, 2000): [Link](http://www.sciencemag.org/content/290/5500/2323.short) <br>SCLLE paper (Mohan et al, 2007): [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4156166) |
-| Zach | 6 Nov | Geo-localization of street views with aerial image databases | [Link](http://dl.acm.org/citation.cfm?id=2071954) |
-| Lloyd | 13 Nov | How do you tell a Blackbird from a Crow? | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6751110&tag=1) |
-| Rishi | 20 Nov | Training Based Spectral Reconstruction from a Single RGB Image | [PDF](http://www.comp.nus.edu.sg/~brown/pdf/eccv2014_spectral_reconstruction.pdf) |
-| Dushyant | 27 Nov | Deep Learning for Detecting Robotic Grasps | [[Link to RSS 2013 Paper](http://pr.cs.cornell.edu/papers/lenz_rss2013_deepgrasping.pdf)][[Link to PAMI 2014 Paper](http://arxiv.org/pdf/1301.3592v6.pdf)] |
+| Eric F | 3 Nov | Convolutional, long short-term memory, fully connected deep neural networks | [[4]](https://drive.google.com/open?id=1d8A7hnn6n3qJl9ty5DhdWh1U8woIT_5LU60KfVZOhco) [[5]](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43455.pdf) |
+| Akash A | 27 Oct | Probabilistic Multi-Class Segmentation for the Amazon Picking Challenge | [[6]](http://www.robotics.tu-berlin.de/fileadmin/fg170/Publikationen_pdf/Jonschkowski-16-Technical-Report.pdf) |
+| Anastasiia V | 13 Oct | Aerial image geolocalization from recognition and matching of roads and intersections | [[7]](https://arxiv.org/abs/1605.08323) |
+| John G | 29 Sep | Cows |
+| Rishi R | 22 Sep | Hierarchical Convolutional Features for Visual Tracking | [[8]](https://sites.google.com/site/chaoma99/iccv15-tracking) |
+| Nader B | 1 Sep | Improving Automated Annotation of Benthic Survey Images Using Wide-band Fluorescence |
+| John G | 25 Aug | Real-Time Human Pose Recognition in Parts from Single Depth Images |
+| Anastasiia V | 18 Aug | Semantic segmentation of aerial images with an ensemble of CNNs | [[9]](http://intanto.net/publications/Marmanis_isprs16.pdf) |
+| Suchet B | 11 Aug | Demo: Real-time object detection | [[10]](http://arxiv.org/abs/1506.01497)[[11]](http://arxiv.org/abs/1506.02640) |
+| Alex Z | 04 Aug | Social LSTM: Human Trajectory Prediction in Crowded Spaces | [[12]](http://web.stanford.edu/~alahi/downloads/CVPR16_N_LSTM.pdf) |
+| Eric F, Lloyd W, Andrew P | 28 Jul | Summary presentations | [[13]](https://drive.google.com/open?id=1l5JLHLX9I2wmrtnmcGj5075DT1rcCJc9HsTpIbqRxHI) |
+| Alex W | 21 Jul | ORB-SLAM: A Versatile and Accurate Monocular SLAM System | [[14]](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7219438&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D7219438) |
+| Steven P | 14 Jul | Tutorial: Kalman Filtering |
+| Rishi R | 30 Jun | Tutorial: Belief Propagation |
+| Nader B | 16 Jun | Progress in the automated identification, measurement, and counting of fish in underwater image sequences |
+| Akash A | 2 Jun | Supersizing Self-supervision: Learning to Grasp from 50K Tries and 700 Robot Hours | [[37]](https://arxiv.org/abs/1509.06825) |
+| Lloyd W | 26 May | Road Detection Based on Illuminant Invariance | [[36]](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=5594640&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D5594640) |
+| Alex Z | 19 May | Context-Based Pedestrian Path Prediction | [[35]](http://www.lookingatpeople.com/eccv14.pdf) |
+| Suchet B | 12 May | Region-Based Convolutional Networks for Accurate Object Detection and Segmentation | [[34]](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7112511&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D7112511) |
+| John G | 28 April | Unsupervised skeleton extraction and motion capture from 3D deformable matching | [[31]](http://www.sciencedirect.com/science/article/pii/S0925231212003499) [[32]](https://docs.google.com/presentation/d/1Ha8EqfYvifBkFEWFcG92vO4SNAUh_ghe-pBwP9SiF7w/edit?usp=sharing) [[33]](https://www.youtube.com/watch?v=WOMq6ex91EM) |
+| Eric F | 21 April | Deep Beamforming Networks for Multi-channel Speech Recognition | [[29]](http://www.clsp.jhu.edu/~guoguo/papers/icassp2016_deep_beamforming.pdf) [[30]](https://drive.google.com/open?id=0B0UM1qm7yZswUFlDWW9BUUdYMWs) |
+| Steven P | 14 April | Residual Neural Networks | [[27]](http://arxiv.org/abs/1512.03385) [[28]](https://docs.google.com/presentation/d/1DJ_Xna10AEbYhPFuDLsm2KyPjNdlhUsXLxrlS1D9bvg/edit?usp=sharing) |
+| Alex W | 31st Mar | Unsupervised Joint Object Discovery and Segmentation in Internet Images | [paper](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&arnumber=6619097&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6619097) |
+| Rishi | 24th Mar | Ground segmentation from stereovision data using denoising autoencoders | |
+| Andrew | 17th Mar | A Machine Learning Approach to Visual Perception of Forest Trails for Mobile Robots | [paper](http://ieeexplore.ieee.org.ezproxy1.library.usyd.edu.au/document/7358076/?arnumber=7358076&newsearch=true&queryText=%20A%20Machine%20Learning%20Approach%20to%20Visual%20Perception%20of%20Forest%20Trails%20for%20Mobile%20Robots) |
+| Pablo | 10th Mar | Introduction to Stereovision and demonstration | [Link](https://www.stereolabs.com/) |
+| Lloyd | 25th Feb | Multimodal Deep Autoencoders for Control of a Mobile Robot | [PDF](http://www.araa.asn.au/acra/acra2015/papers/pap149.pdf) |
+| Rishi | 18th Feb | Fisher and VLAD with FLAIR | [PDF](http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Sande_Fisher_and_VLAD_2014_CVPR_paper.pdf) |
+| Anastasia V | 11th Feb | Visual-inertial navigation for pinpoint planetary landing using scale-based landmark matching | [Link](http://www.sciencedirect.com/science/article/pii/S0921889016000142) |
+| Suchet B | 4th Feb | Lempitsky [2010] Learning to Count Objects in Images | [Link](http://www.robots.ox.ac.uk/~vgg/research/counting/) |
+| Alex Z | 28th Jan | Accurate 3d Pose Estimation from a Single Depth Image | [PDF](https://www.inf.ethz.ch/personal/pomarc/pubs/YeICCV11.pdf) |
 
 #### 2015
 
-| Date | Presenter | Paper Title | Related Link | 
+| Presenter | Date | Paper Title | Related Link | 
 | ---------| ----------- | ---------| ----------- |
-| Alex W | 12 Mar 2015 | Live Metric 3D Reconstruction on Mobile Phones | [Link](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6751117) |
-| Dushyant | 19 Mar | Matrix Completion for Weakly-Supervised Multi-Label Image Classification | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6866218) |
-| Suchet | 26 Mar | Large-Scale Live Active Learning: Training Object Detectors with Crawled Data and Crowds | [Link](http://link.springer.com/article/10.1007%2Fs11263-014-0721-9#page-1) |
-| Marcos | 2 Apr | Single Image Haze Removal Using Dark Channel Prior | [PDF](http://research.microsoft.com/en-us/um/people/jiansun/papers/dehaze_cvpr2009.pdf) |
-| Rishi | 9 Apr | Compressive Rendering: A Rendering Application of Compressed Sensing | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=5432169) |
-| Zyner | 16 Apr | Exploiting Reflection Change for Automatic Reflection Removal. | [PDF](http://www.cv-foundation.org/openaccess/content_iccv_2013/papers/Li_Exploiting_Reflection_Change_2013_ICCV_paper.pdf) |
-| Victor | 23 Apr | A higher-order CRF model for road network extraction | [PDF](http://www.igp.ethz.ch/photogrammetry/publications/pdf_folder/cvpr2013_1227_cr.pdf) |
-| Zac | 30 Apr | 3D Shape and Indirect Appearance By Structured Light Transport | [PDF](http://www.cs.toronto.edu/~motoole/papers/14.cvpr.slt.pdf) |
-| Lloyd | 7 May | Who Do I Look Like? Determining Parent-Offspring Resemblance via Gated Autoencoders | [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6909623&tag=1) |
-| Wolfram | 21 May | Semantic parsing for priming object detection in indoors RGB-D scenes | [PDF](http://ijr.sagepub.com/content/34/4-5/582.full.pdf+html) |
-| Dushyant | 28 May | Convolutional Deep Belief Networks for Scalable Unsupervised Learning of Hierarchical Representations | [PDF](http://web.eecs.umich.edu/~honglak/icml09-ConvolutionalDeepBeliefNetworks.pdf) |
-| Suchet | 4 June | Discovering Hidden Factors of Variation in Deep Networks | [Link](http://arxiv.org/pdf/1412.6583v3) |
-| Trevor | 11th June | Applying image classification to Sonar Data. | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1268456) |
-| David | 18th June | 3-D SAR Focussing from Multipass Signals using Compressive Sampling | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=5549892) |
-| Anastasiia | 2nd July | Delineation and geometric modeling of road networks | [PDF](http://www.poullis.org/pubs/POULLIS_ISPRS2009.pdf) |
-| Marcos | 16th July | Laser Speckle Photography for Surface Tampering Detection. | [PDF](http://groups.csail.mit.edu/graphics/speckle/speckle_final_low_res.pdf) |
-| Alex W | 23rd July | Spectral-Spatial Constraint Hyperspectral Image Classification | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6527932) |
-| Rishi | 30 July | Paired Regions for Shadow Detection and Removal | [PDF](http://dhoiem.cs.illinois.edu/publications/pami12_shadow.pdf) |
-| Victor | 6 Aug | Stable Multi-Target Tracking in Real-Time Surveillance Video | [Link](http://www.robots.ox.ac.uk/ActiveVision/Publications/benfold_reid_cvpr2011/benfold_reid_cvpr2011.html) |
-| Alex Z | 13 Aug | The Stixel World - A Compact Medium Level Representation of the 3D-World | [PDF](http://www.lelaps.de/papers/badino_dagm09.pdf) |
-| Zach | 20 Aug | Layered Interpretation of Street View Images | [PDF](http://arxiv.org/pdf/1506.04723.pdf) |
-| Lloyd | 27 Aug | 24 / 7 place recognition by view synthesis | [PDF](http://www.di.ens.fr/~josef/publications/Torii15.pdf) |
-| Wolfram | 3 Sep | Decision Making Under Uncertain Segmentations | [PDF](http://autsys.aalto.fi/en/attach/JoniPajarinen/pajarinen_icra2015_online.pdf) |
-| Dushyant | 10 Sep | Explaining and Harnessing Adversarial Examples | [PDF](http://arxiv.org/pdf/1412.6572v3.pdf) |
-| Anastasiia | 24 Sept | Accurate Urban Road Centerline Extraction from VHR Imagery via Multiscale Segmentation and Tensor Voting | [PDF](http://arxiv.org/pdf/1508.06163.pdf) |
-| Suchet | 01 Oct | Long [2015] Fully Convolutional Networks for Semantic Segmentation | [PDF](http://www.cs.berkeley.edu/~jonlong/long_shelhamer_fcn.pdf) |
-| Trevor | 08 Oct | Subtasks of Unconstrained Face Recognition | [PDF](http://cbcl.mit.edu/publications/ps/Leibo_Liao_Poggio_VISAPP_2014.pdf) |
-| Anastasiia | 29th Oct | SVO: Fast Semi-Direct Monocular Visual Odometry | [PDF](http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf) |
-| Mikkel | 5th Nov | Online novelty-based visual obstacle detection for field robotics | [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7139748&tag=1) |
-| Rishi | 27th Nov | Shadow Optimization from Structured Deep Edge Detection | [PDF](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Shen_Shadow_Optimization_From_2015_CVPR_paper.pdf) |
 | Alex W | 3rd Dec | A Comparison of Crowd Commotion Measures from Generative Models | [PDF](http://www.cv-foundation.org/openaccess/content_cvpr_workshops_2015/W04/papers/Mohammadi_A_Comparison_of_2015_CVPR_paper.pdf) |
+| Rishi | 27th Nov | Shadow Optimization from Structured Deep Edge Detection | [PDF](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Shen_Shadow_Optimization_From_2015_CVPR_paper.pdf) |
+| Mikkel | 5th Nov | Online novelty-based visual obstacle detection for field robotics | [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7139748&tag=1) |
+| Anastasiia | 29th Oct | SVO: Fast Semi-Direct Monocular Visual Odometry | [PDF](http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf) |
+| Trevor | 08 Oct | Subtasks of Unconstrained Face Recognition | [PDF](http://cbcl.mit.edu/publications/ps/Leibo_Liao_Poggio_VISAPP_2014.pdf) |
+| Suchet | 01 Oct | Long [2015] Fully Convolutional Networks for Semantic Segmentation | [PDF](http://www.cs.berkeley.edu/~jonlong/long_shelhamer_fcn.pdf) |
+| Anastasiia | 24 Sept | Accurate Urban Road Centerline Extraction from VHR Imagery via Multiscale Segmentation and Tensor Voting | [PDF](http://arxiv.org/pdf/1508.06163.pdf) |
+| Dushyant | 10 Sep | Explaining and Harnessing Adversarial Examples | [PDF](http://arxiv.org/pdf/1412.6572v3.pdf) |
+| Wolfram | 3 Sep | Decision Making Under Uncertain Segmentations | [PDF](http://autsys.aalto.fi/en/attach/JoniPajarinen/pajarinen_icra2015_online.pdf) |
+| Lloyd | 27 Aug | 24 / 7 place recognition by view synthesis | [PDF](http://www.di.ens.fr/~josef/publications/Torii15.pdf) |
+| Zach | 20 Aug | Layered Interpretation of Street View Images | [PDF](http://arxiv.org/pdf/1506.04723.pdf) |
+| Alex Z | 13 Aug | The Stixel World - A Compact Medium Level Representation of the 3D-World | [PDF](http://www.lelaps.de/papers/badino_dagm09.pdf) |
+| Victor | 6 Aug | Stable Multi-Target Tracking in Real-Time Surveillance Video | [Link](http://www.robots.ox.ac.uk/ActiveVision/Publications/benfold_reid_cvpr2011/benfold_reid_cvpr2011.html) |
+| Rishi | 30 July | Paired Regions for Shadow Detection and Removal | [PDF](http://dhoiem.cs.illinois.edu/publications/pami12_shadow.pdf) |
+| Alex W | 23rd July | Spectral-Spatial Constraint Hyperspectral Image Classification | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6527932) |
+| Marcos | 16th July | Laser Speckle Photography for Surface Tampering Detection. | [PDF](http://groups.csail.mit.edu/graphics/speckle/speckle_final_low_res.pdf) |
+| Anastasiia | 2nd July | Delineation and geometric modeling of road networks | [PDF](http://www.poullis.org/pubs/POULLIS_ISPRS2009.pdf) |
+| David | 18th June | 3-D SAR Focussing from Multipass Signals using Compressive Sampling | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=5549892) |
+| Trevor | 11th June | Applying image classification to Sonar Data. | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1268456) |
+| Suchet | 4 June | Discovering Hidden Factors of Variation in Deep Networks | [Link](http://arxiv.org/pdf/1412.6583v3) |
+| Dushyant | 28 May | Convolutional Deep Belief Networks for Scalable Unsupervised Learning of Hierarchical Representations | [PDF](http://web.eecs.umich.edu/~honglak/icml09-ConvolutionalDeepBeliefNetworks.pdf) |
+| Wolfram | 21 May | Semantic parsing for priming object detection in indoors RGB-D scenes | [PDF](http://ijr.sagepub.com/content/34/4-5/582.full.pdf+html) |
+| Lloyd | 7 May | Who Do I Look Like? Determining Parent-Offspring Resemblance via Gated Autoencoders | [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6909623&tag=1) |
+| Zac | 30 Apr | 3D Shape and Indirect Appearance By Structured Light Transport | [PDF](http://www.cs.toronto.edu/~motoole/papers/14.cvpr.slt.pdf) |
+| Victor | 23 Apr | A higher-order CRF model for road network extraction | [PDF](http://www.igp.ethz.ch/photogrammetry/publications/pdf_folder/cvpr2013_1227_cr.pdf) |
+| Zyner | 16 Apr | Exploiting Reflection Change for Automatic Reflection Removal. | [PDF](http://www.cv-foundation.org/openaccess/content_iccv_2013/papers/Li_Exploiting_Reflection_Change_2013_ICCV_paper.pdf) |
+| Rishi | 9 Apr | Compressive Rendering: A Rendering Application of Compressed Sensing | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=5432169) |
+| Marcos | 2 Apr | Single Image Haze Removal Using Dark Channel Prior | [PDF](http://research.microsoft.com/en-us/um/people/jiansun/papers/dehaze_cvpr2009.pdf) |
+| Suchet | 26 Mar | Large-Scale Live Active Learning: Training Object Detectors with Crawled Data and Crowds | [Link](http://link.springer.com/article/10.1007%2Fs11263-014-0721-9#page-1) |
+| Dushyant | 19 Mar | Matrix Completion for Weakly-Supervised Multi-Label Image Classification | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6866218) |
+| Alex W | 12 Mar 2015 | Live Metric 3D Reconstruction on Mobile Phones | [Link](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6751117) |
 
-#### 2016
+#### 2014
 
-| Date | Presenter | Paper Title | Related Link | 
+| Presenter | Date | Paper Title | Related Link | 
 | ---------| ----------- | ---------| ----------- |
-| Alex Z | 28th Jan | Accurate 3d Pose Estimation from a Single Depth Image | [PDF](https://www.inf.ethz.ch/personal/pomarc/pubs/YeICCV11.pdf) |
-| Suchet B | 4th Feb | Lempitsky [2010] Learning to Count Objects in Images | [Link](http://www.robots.ox.ac.uk/~vgg/research/counting/) |
-| Anastasia V | 11th Feb | Visual-inertial navigation for pinpoint planetary landing using scale-based landmark matching | [Link](http://www.sciencedirect.com/science/article/pii/S0921889016000142) |
-| Rishi | 18th Feb | Fisher and VLAD with FLAIR | [PDF](http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Sande_Fisher_and_VLAD_2014_CVPR_paper.pdf) |
-| Lloyd | 25th Feb | Multimodal Deep Autoencoders for Control of a Mobile Robot | [PDF](http://www.araa.asn.au/acra/acra2015/papers/pap149.pdf) |
-| Pablo | 10th Mar | Introduction to Stereovision and demonstration | [Link](https://www.stereolabs.com/) |
-| Andrew | 17th Mar | A Machine Learning Approach to Visual Perception of Forest Trails for Mobile Robots | [paper](http://ieeexplore.ieee.org.ezproxy1.library.usyd.edu.au/document/7358076/?arnumber=7358076&newsearch=true&queryText=%20A%20Machine%20Learning%20Approach%20to%20Visual%20Perception%20of%20Forest%20Trails%20for%20Mobile%20Robots) |
-| Rishi | 24th Mar | Ground segmentation from stereovision data using denoising autoencoders | |
-| Alex W | 31st Mar | Unsupervised Joint Object Discovery and Segmentation in Internet Images | [paper](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&arnumber=6619097&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6619097) |
-| Steven P | 14 April | Residual Neural Networks | [[27]](http://arxiv.org/abs/1512.03385) [[28]](https://docs.google.com/presentation/d/1DJ_Xna10AEbYhPFuDLsm2KyPjNdlhUsXLxrlS1D9bvg/edit?usp=sharing) |
-| Eric F | 21 April | Deep Beamforming Networks for Multi-channel Speech Recognition | [[29]](http://www.clsp.jhu.edu/~guoguo/papers/icassp2016_deep_beamforming.pdf) [[30]](https://drive.google.com/open?id=0B0UM1qm7yZswUFlDWW9BUUdYMWs) |
-| John G | 28 April | Unsupervised skeleton extraction and motion capture from 3D deformable matching | [[31]](http://www.sciencedirect.com/science/article/pii/S0925231212003499) [[32]](https://docs.google.com/presentation/d/1Ha8EqfYvifBkFEWFcG92vO4SNAUh_ghe-pBwP9SiF7w/edit?usp=sharing) [[33]](https://www.youtube.com/watch?v=WOMq6ex91EM) |
-| Suchet B | 12 May | Region-Based Convolutional Networks for Accurate Object Detection and Segmentation | [[34]](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7112511&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D7112511) |
-| Alex Z | 19 May | Context-Based Pedestrian Path Prediction | [[35]](http://www.lookingatpeople.com/eccv14.pdf) |
-| Lloyd W | 26 May | Road Detection Based on Illuminant Invariance | [[36]](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=5594640&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D5594640) |
-| Akash A | 2 Jun | Supersizing Self-supervision: Learning to Grasp from 50K Tries and 700 Robot Hours | [[37]](https://arxiv.org/abs/1509.06825) |
-| Nader B | 16 Jun | Progress in the automated identification, measurement, and counting of fish in underwater image sequences |
-| Rishi R | 30 Jun | Tutorial: Belief Propagation |
-| Steven P | 14 Jul | Tutorial: Kalman Filtering |
-| Alex W | 21 Jul | ORB-SLAM: A Versatile and Accurate Monocular SLAM System | [[14]](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7219438&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D7219438) |
-| Eric F, Lloyd W, Andrew P | 28 Jul | Summary presentations | [[13]](https://drive.google.com/open?id=1l5JLHLX9I2wmrtnmcGj5075DT1rcCJc9HsTpIbqRxHI) |
-| Alex Z | 04 Aug | Social LSTM: Human Trajectory Prediction in Crowded Spaces | [[12]](http://web.stanford.edu/~alahi/downloads/CVPR16_N_LSTM.pdf) |
-| Suchet B | 11 Aug | Demo: Real-time object detection | [[10]](http://arxiv.org/abs/1506.01497)[[11]](http://arxiv.org/abs/1506.02640) |
-| Anastasiia V | 18 Aug | Semantic segmentation of aerial images with an ensemble of CNNs | [[9]](http://intanto.net/publications/Marmanis_isprs16.pdf) |
-| John G | 25 Aug | Real-Time Human Pose Recognition in Parts from Single Depth Images |
-| Nader B | 1 Sep | Improving Automated Annotation of Benthic Survey Images Using Wide-band Fluorescence |
-| Rishi R | 22 Sep | Hierarchical Convolutional Features for Visual Tracking | [[8]](https://sites.google.com/site/chaoma99/iccv15-tracking) |
-| John G | 29 Sep | Cows |
-| Anastasiia V | 13 Oct | Aerial image geolocalization from recognition and matching of roads and intersections | [[7]](https://arxiv.org/abs/1605.08323) |
-| Akash A | 27 Oct | Probabilistic Multi-Class Segmentation for the Amazon Picking Challenge | [[6]](http://www.robotics.tu-berlin.de/fileadmin/fg170/Publikationen_pdf/Jonschkowski-16-Technical-Report.pdf) |
-| Eric F | 3 Nov | Convolutional, long short-term memory, fully connected deep neural networks | [[4]](https://drive.google.com/open?id=1d8A7hnn6n3qJl9ty5DhdWh1U8woIT_5LU60KfVZOhco) [[5]](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43455.pdf) |
+| Dushyant | 27 Nov | Deep Learning for Detecting Robotic Grasps | [[Link to RSS 2013 Paper](http://pr.cs.cornell.edu/papers/lenz_rss2013_deepgrasping.pdf)][[Link to PAMI 2014 Paper](http://arxiv.org/pdf/1301.3592v6.pdf)] |
+| Rishi | 20 Nov | Training Based Spectral Reconstruction from a Single RGB Image | [PDF](http://www.comp.nus.edu.sg/~brown/pdf/eccv2014_spectral_reconstruction.pdf) |
+| Lloyd | 13 Nov | How do you tell a Blackbird from a Crow? | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6751110&tag=1) |
+| Zach | 6 Nov | Geo-localization of street views with aerial image databases | [Link](http://dl.acm.org/citation.cfm?id=2071954) |
+| Alex | 30 Oct | Dimensionality Reduction of Hyperspectral Images Based on Robust Spatial Information Using Locally Linear Embedding | This paper (Fang et al, 2014): [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6779602&tag=1) <br>Original LLE paper (Roweis & Saul, 2000): [Link](http://www.sciencemag.org/content/290/5500/2323.short) <br>SCLLE paper (Mohan et al, 2007): [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4156166) |
+| Suchet | 23 Oct | Scene parsing with Multiscale Feature Learning, Purity Trees, and Optimal Covers | [PDF](http://pub.clement.farabet.net/icml12.pdf) |
+| Victor | 16 Oct | Combining 3D Shape, Color, and Motion for Robust Anytime Tracking | [Link](http://www.roboticsproceedings.org/rss10/p14.html) |
+| Mike | 9 Oct | Confidence Sets for Fine-Grained Categorization and Plant Species Identification | [link.springer.com/article/10.1007/s11263-014-0743-3](http://link.springer.com/article/10.1007/s11263-014-0743-3) |
+| Don | 25 Sept | Eyeglasses-free Display: Towards Correcting Visual Aberrations with Computational Light Field Displays | [Link](http://dl.acm.org/citation.cfm?id=2601122) |
+| Dushyant | 18 Sept | From Large Scale Image Categorization to Entry-Level Categories | [[Link to publication](http://www.tamaraberg.com/papers/entrylevel.pdf)] |
+| Martin | 28 August | FicTrac: A visual method for tracking spherical motion and generating fictive animal paths | [[Link to publication](http://www.sciencedirect.com/science/article/pii/S0165027014000211)] |
+| Rishi | 14 August | First Person Hyperlapse Videos | [PDF](http://research.microsoft.com/en-us/um/redmond/projects/hyperlapse/paper/hyperlapse.pdf) |
+| Lloyd | 17 July | Hyperspectral Unmixing Overview: Geometrical, Statistical, and Sparse Regression-Based Approaches | [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6200362&tag=1) |
+| Troy | 10 July | Sky segmentation with ultraviolet images can be used for navigation | [Link](http://www.roboticsproceedings.org/rss10/p47.html) |
+| Suchet | 3 July | Active Learning for Domain Adaptation in the Supervised Classification of Remote Sensing Images | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=06198883) |
+| Rishi | 26 June | Intrinsic Scene Properties from a Single RGB-D Image, Barron and Malik (2013) | [PDF](http://www.cs.berkeley.edu/~barron/BarronMalikCVPR2013.pdf) |
+| Dushyant | 19 June | Learning to Label Aerial Images from Noisy Data, by Mnih, V., and Hinton, G. (2012) | [PDF](http://www.cs.toronto.edu/~fritz/absps/noisy_maps.pdf) |
+| Navid | 12 June | HOGgles: Visualizing Object Detection Features | [[Link to publication](http://www.cv-foundation.org/openaccess/content_iccv_2013/papers/Vondrick_HOGgles_Visualizing_Object_2013_ICCV_paper.pdf)] |
+| Donald | 05 June | Multiplexing for Optimal Lighting | [[link](http://www.cs.columbia.edu/~belhumeur/journal/multiplex-TPAMI20071023.pdf)] |
+| Marcos | 22 May | Separating Reflective and Fluorescent Components of an Image | [[Link to publication](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5995704)] |
+| Martin | 15 May | Modeling of Tree Branches by Bayesian Network Structure Inference | [[Link to publication](http://diglib.eg.org/EG/DL/PE/3DPVT/3DPVT2010Papers/30_paper022.pdf)] |
+| Lloyd | 08 May | Early Detection and classification of Plant Diseases with Support Vector Machines Based on Hyperspectral Reflectance | [[Link to publication on ScienceDirect](http://www.sciencedirect.com/science/article/pii/S0168169910001262)] |
+| T-Roy | 01 May | Recovering three-dimensional shape around a corner using ultrafast time-of-flight imaging | [[link to publication in usyd library](http://usyd.summon.serialssolutions.com/2.0.0/link/0/eLvHCXMwVZ1LDgJBCESJ8QQmuvYCndC_6WFtnHgAPQA0sPT-S5nEhd6BVNUjgQK4WljwElE0i4ehV_FOGmPRpHBgD_vfGvtHzbcTHOx9htd2f94e6VsGkOZ-jJWGkqmqrEgyiJ3I50BdzSwyb8vMiExkVXBy4bx_crI2R9elSmk9X-AYQG0fbFomkw)] [[pre-publication version](http://www.researchgate.net/publication/221877712_Recovering_three-dimensional_shape_around_a_corner_using_ultrafast_time-of-flight_imaging/file/d912f50f02fb700182.pdf) ] [[supplementary](http://www.nature.com/ncomms/journal/v3/n3/extref/ncomms1747-s1.pdf)][[movie](http://www.nature.com/ncomms/journal/v3/n3/extref/ncomms1747-s2.mov)] |
+| Victor | 17 Apr | Multi-object tracking | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6619316) |
+| Rishi | 10 Apr | Hyperspectral imaging | [Link](http://dl.acm.org/citation.cfm?id=2185534) |
+| Donald | 03 Apr | Motion invariant imaging by means of focal sweep | [paper](http://wiki.cas.edu.au/cas/standards/images/7/73/Znamenskiy2011motion.pdf "Znamenskiy2011motion.pdf") |
+| Navid | 27 Mar | Integrated Pedestrian and Direction Classification using a Random Decision Forest | [paper](http://wiki.cas.edu.au/cas/standards/images/3/39/PedDetection.pdf "PedDetection.pdf") |
+| Suchet | 20 Mar | A Survey of Active Learning Algorithms for Supervised Remote Sensing Image Classification. | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=05742970) |
+| Dushyant | 6 Mar | A Bayesian Approach to Multimodal Visual Dictionary Learning by Irie, Go; Liu, Dong; Li, Zhenguo; Chang, Shih-Fu | [PDF](http://www.cv-foundation.org/openaccess/content_cvpr_2013/papers/Irie_A_Bayesian_Approach_2013_CVPR_paper.pdf) |
+| Michael B | 13 Feb | On Taxonomies for Multi-class Image Categorization by Binder, Alexander; Müller, Klaus-Robert; Kawanabe, Motoaki | [PDF](https://australiancentreforrobotics.atlassian.net/wiki/download/attachments/8028179/2012_IJCV_Binder_On_Taxonomies_for_Multi-class_Image_Categorization.pdf?version=1&modificationDate=1487148401000&cacheVersion=1&api=v2) |
+| Calvin | 6 Feb | A Visual Vocabulary for Flower Classification by Nilsback, M-E. and Zisserman, A. | [PDF](http://eprints.pascal-network.org/archive/00002116/01/nilsback06.pdf) |
+| Troy | 30 Jan | Piecewise Rigid Scene Flow | [PDF](http://www.cv-foundation.org/openaccess/content_iccv_2013/papers/Vogel_Piecewise_Rigid_Scene_2013_ICCV_paper.pdf) |
+| Alastair | 23 Jan | [PDF](https://www.cs.princeton.edu/~blei/papers/WangBleiFeiFei2009.pdf), [Code](http://www.cs.cmu.edu/~chongw/slda/) |
+
+#### 2013
+
+| Presenter | Date | Paper Title | Related Link | 
+| ---------| ----------- | ---------| ----------- |
+| Victor | 21 Nov | Visual Tracking | [Link](http://vision.ucsd.edu/~bbabenko/project_miltrack.shtml) |
+| Rishi | 7 Nov | Colour Constancy | [Link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5986707&tag=1) |
+| Zachary | 24 Oct | A Discriminatively Trained, Multiscale, Deformable Part Model | [Link](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4587597) |
+| Tariq | 17 Oct | KAZE Features | [PDF](http://www.doc.ic.ac.uk/~ajd/Publications/alcantarilla_etal_eccv2012.pdf), [Link](http://www.robesafe.com/personal/pablo.alcantarilla/kaze.html), |
+| Navid | 3 Oct | Object discovery and segmentation | [paper](https://australiancentreforrobotics.atlassian.net/wiki/download/attachments/8028179/Russell-2006-Multiple_Segmentations_Object_Discovery.pdf?version=1&modificationDate=1487148401000&cacheVersion=1&api=v2)|
